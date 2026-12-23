@@ -144,7 +144,7 @@ const OrderReceiptModal = ({ open, onClose, orderData, branchInfo, onPrint }) =>
         branchInfo?.businessname ||
         branchInfo?.businessName ||
         orderData?.businessName ||
-        "SAVORYOPS RESTAURANT";
+        "ARBODINE RESTAURANT";
 
     const branchName =
         branchInfo?.branchname ||

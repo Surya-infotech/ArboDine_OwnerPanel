@@ -8,7 +8,7 @@ import {
 } from "../utils/bluetoothPrinter";
 import { useLanguage } from "../Context/useLanguage";
 
-export const useBluetoothPrinter = (defaultBranchTitle = "SavoryOps") => {
+export const useBluetoothPrinter = (defaultBranchTitle = "ArboDine") => {
     const { translations = {} } = useLanguage();
 
     const [bluetoothDevice, setBluetoothDevice] = useState(null);

@@ -805,7 +805,7 @@ const PublicKotDisplay = () => {
         }
         try {
             setPrinterMessage(t.printingtestslip);
-            await printTestSlip(session, branchTitleRef.current || "SavoryOps");
+            await printTestSlip(session, branchTitleRef.current || "ArboDine");
             setPrinterMessage(t.testprintsent);
             setTimeout(() => setPrinterMessage(""), 3500);
         } catch (err) {
