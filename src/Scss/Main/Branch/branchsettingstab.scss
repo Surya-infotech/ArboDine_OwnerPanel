@@ -948,8 +948,8 @@
         gap: 16px;
 
         &.is-valid {
-            background: color-mix(in srgb, var(--success-color, #16a34a) 12%, transparent);
-            color: var(--success-color, #15803d);
+            background: color-mix(in srgb, var(--success-color, #102A43) 12%, transparent);
+            color: var(--success-color, #0B1E30);
         }
 
         &.is-invalid {

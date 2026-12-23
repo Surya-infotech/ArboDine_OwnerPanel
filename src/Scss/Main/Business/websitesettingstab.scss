@@ -410,8 +410,8 @@
 
                     &:hover {
                         transform: translateY(-2px);
-                        box-shadow: 0 8px 20px -3px rgba(2, 136, 2, 0.12);
-                        border-color: rgba(2, 136, 2, 0.25);
+                        box-shadow: 0 8px 20px -3px rgba(16, 42, 67, 0.12);
+                        border-color: rgba(16, 42, 67, 0.25);
                     }
 
                     .preview-icon-wrapper {
@@ -425,8 +425,8 @@
                         font-size: 1.25rem;
 
                         &.feature-icon-green {
-                            background: rgba(2, 136, 2, 0.1);
-                            color: #028802;
+                            background: rgba(16, 42, 67, 0.1);
+                            color: #102A43;
                         }
 
                         &.feature-icon-amber {
@@ -544,8 +544,8 @@
                             font-size: 1.05rem;
 
                             &.feature-icon-green {
-                                background: rgba(2, 136, 2, 0.1);
-                                color: #028802;
+                                background: rgba(16, 42, 67, 0.1);
+                                color: #102A43;
                             }
 
                             &.feature-icon-amber {
@@ -1215,7 +1215,7 @@ body.rtl-mode {
             color: #ffffff;
             border: none;
             cursor: pointer;
-            box-shadow: 0 2px 8px rgba(2, 136, 2, 0.25);
+            box-shadow: 0 2px 8px rgba(16, 42, 67, 0.25);
             transition: all 0.2s ease;
 
             &:hover {
@@ -1442,9 +1442,9 @@ body.rtl-mode {
                             }
 
                             &.pill-emerald {
-                                background: rgba(2, 136, 2, 0.12);
-                                color: #028802;
-                                border: 1px solid rgba(2, 136, 2, 0.25);
+                                background: rgba(16, 42, 67, 0.12);
+                                color: #102A43;
+                                border: 1px solid rgba(16, 42, 67, 0.25);
                             }
 
                             &.pill-amber {
@@ -1657,9 +1657,9 @@ body.rtl-mode {
                         }
 
                         &.pill-emerald {
-                            border-color: #028802 !important;
+                            border-color: #102A43 !important;
                             .color-swatch {
-                                background: #028802 !important;
+                                background: #102A43 !important;
                             }
                         }
 

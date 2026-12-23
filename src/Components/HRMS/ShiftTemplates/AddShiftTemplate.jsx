@@ -12,7 +12,7 @@ import CheckToken from '../../../utils/CheckToken';
 import HandleUnauthorized from '../../../utils/HandleUnauthorized';
 import '../../../Scss/HRMS/ShiftTemplates/addshifttemplate.scss';
 
-const SHIFT_COLORS = ['#0284c7', '#16a34a', '#9333ea', '#d97706', '#dc2626', '#0f766e'];
+const SHIFT_COLORS = ['#0284c7', '#102A43', '#9333ea', '#d97706', '#dc2626', '#0f766e'];
 
 const AddShiftTemplate = () => {
     const navigate = useNavigate();

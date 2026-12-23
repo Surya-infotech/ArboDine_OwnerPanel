@@ -454,9 +454,9 @@ body:has(.public-kot-page) {
   border: 1px solid #cbd5e1;
 
   &--connected {
-    background: #ecfdf5;
-    color: #065f46;
-    border-color: #a7f3d0;
+    background: #F7F5EF;
+    color: #0B1E30;
+    border-color: #DFC48C;
   }
 
   &--connecting {
@@ -474,8 +474,8 @@ body:has(.public-kot-page) {
   display: inline-block;
 
   &--connected {
-    background-color: #10b981;
-    box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.7);
+    background-color: #102A43;
+    box-shadow: 0 0 0 0 rgba(16, 42, 67, 0.7);
     animation: btPulse 1.8s infinite;
   }
 
@@ -487,15 +487,15 @@ body:has(.public-kot-page) {
 
 @keyframes btPulse {
   0% {
-    box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.7);
+    box-shadow: 0 0 0 0 rgba(16, 42, 67, 0.7);
   }
 
   70% {
-    box-shadow: 0 0 0 6px rgba(16, 185, 129, 0);
+    box-shadow: 0 0 0 6px rgba(16, 42, 67, 0);
   }
 
   100% {
-    box-shadow: 0 0 0 0 rgba(16, 185, 129, 0);
+    box-shadow: 0 0 0 0 rgba(16, 42, 67, 0);
   }
 }
 
@@ -572,9 +572,9 @@ body:has(.public-kot-page) {
     color: #64748b;
 
     &.active {
-      background: #ecfdf5;
-      border-color: #10b981;
-      color: #047857;
+      background: #F7F5EF;
+      border-color: #102A43;
+      color: #0B1E30;
     }
 
     &:hover:not(:disabled) {
@@ -678,9 +678,9 @@ body:has(.public-kot-page) {
   }
 
   &--printing {
-    background: #ecfdf5;
-    border-color: #10b981;
-    color: #065f46;
+    background: #F7F5EF;
+    border-color: #102A43;
+    color: #0B1E30;
   }
 }
 
@@ -831,12 +831,12 @@ body:has(.public-kot-page) {
   }
 
   &--active {
-    border-color: var(--primary-color, #10b981) !important;
-    background: #ecfdf5 !important;
-    color: #065f46 !important;
+    border-color: var(--primary-color, #102A43) !important;
+    background: #F7F5EF !important;
+    color: #0B1E30 !important;
 
     .station-chip-count {
-      background: #10b981;
+      background: #102A43;
       color: #fff;
     }
   }
@@ -987,12 +987,12 @@ body:has(.public-kot-page) {
   }
 
   &.urgency-normal {
-    background: #ecfdf5;
-    color: #047857;
-    border: 1px solid #a7f3d0;
+    background: #F7F5EF;
+    color: #0B1E30;
+    border: 1px solid #DFC48C;
 
     .kds-timer-icon {
-      color: #059669;
+      color: #1D4268;
     }
   }
 
@@ -1081,7 +1081,7 @@ body:has(.public-kot-page) {
         }
 
         &.checked {
-          color: #10b981;
+          color: #102A43;
         }
 
         &.cancelled {
@@ -1271,7 +1271,7 @@ body:has(.public-kot-page) {
     }
 
     &--ready {
-      background: linear-gradient(135deg, #10b981, #059669);
+      background: linear-gradient(135deg, #102A43, #1D4268);
     }
 
     &--complete {
@@ -1514,7 +1514,7 @@ body:has(.public-kot-page) {
     padding: 0.4rem 0.85rem;
     border-radius: 6px;
     border: none;
-    background: var(--primary-color, #16a34a);
+    background: var(--primary-color, #102A43);
     color: #fff;
     font-size: 0.8rem;
     font-weight: 600;

@@ -64,14 +64,14 @@
         border-color: #bfdbfe;
       }
       &.completed {
-        background-color: #ecfdf5;
-        color: #047857;
-        border-color: #a7f3d0;
+        background-color: #F7F5EF;
+        color: #0B1E30;
+        border-color: #DFC48C;
       }
       &.in_use {
-        background-color: #ecfdf5;
-        color: #047857;
-        border-color: #a7f3d0;
+        background-color: #F7F5EF;
+        color: #0B1E30;
+        border-color: #DFC48C;
       }
       &.in_storage {
         background-color: #eff6ff;
@@ -169,7 +169,7 @@
         word-break: break-word;
 
         &.cost-value {
-          color: #047857;
+          color: #0B1E30;
           font-size: 15px;
         }
 
@@ -225,9 +225,9 @@
     }
     &.completed,
     &.in_use {
-      background-color: #ecfdf5;
-      color: #047857;
-      border-color: #a7f3d0;
+      background-color: #F7F5EF;
+      color: #0B1E30;
+      border-color: #DFC48C;
     }
     &.in_storage {
       background-color: #eff6ff;

@@ -522,7 +522,7 @@
                                     align-items: center;
 
                                     svg {
-                                        color: var(--primary-color, #43a047);
+                                        color: var(--primary-color, #102A43);
                                     }
                                 }
                             }
@@ -696,16 +696,16 @@
                     }
 
                     .complete-button {
-                        background-color: #16a34a;
+                        background-color: #102A43;
                         color: white;
-                        border: 1px solid #16a34a;
-                        box-shadow: 0 2px 4px rgba(22, 163, 74, 0.25);
+                        border: 1px solid #102A43;
+                        box-shadow: 0 2px 4px rgba(16, 42, 67, 0.25);
 
                         &:hover {
-                            background-color: #15803d;
-                            border-color: #15803d;
+                            background-color: #0B1E30;
+                            border-color: #0B1E30;
                             color: white;
-                            box-shadow: 0 4px 8px rgba(22, 163, 74, 0.35);
+                            box-shadow: 0 4px 8px rgba(16, 42, 67, 0.35);
                         }
 
                         &:disabled {
@@ -829,7 +829,7 @@
                     }
 
                     &.dine-in {
-                        background-color: #10b981;
+                        background-color: #102A43;
                     }
 
                     &.quick-order {
@@ -926,18 +926,18 @@
                     }
 
                     &.branch-info-card {
-                        border-color: rgba(16, 185, 129, 0.25);
-                        background: linear-gradient(135deg, rgba(16, 185, 129, 0.08) 0%, rgba(16, 185, 129, 0.02) 100%), var(--page-color, #fff);
-                        box-shadow: 0 2px 8px rgba(16, 185, 129, 0.08);
+                        border-color: rgba(16, 42, 67, 0.25);
+                        background: linear-gradient(135deg, rgba(16, 42, 67, 0.08) 0%, rgba(16, 42, 67, 0.02) 100%), var(--page-color, #fff);
+                        box-shadow: 0 2px 8px rgba(16, 42, 67, 0.08);
 
                         .branch-icon-wrap {
-                            background: #10b981;
-                            box-shadow: 0 2px 6px rgba(16, 185, 129, 0.35);
+                            background: #102A43;
+                            box-shadow: 0 2px 6px rgba(16, 42, 67, 0.35);
                         }
 
                         &:hover {
-                            border-color: rgba(16, 185, 129, 0.5);
-                            box-shadow: 0 6px 16px rgba(16, 185, 129, 0.16);
+                            border-color: rgba(16, 42, 67, 0.5);
+                            box-shadow: 0 6px 16px rgba(16, 42, 67, 0.16);
                         }
                     }
 
@@ -1072,50 +1072,50 @@
                         }
 
                         &.status-ready-to-serve {
-                            border-color: rgba(16, 185, 129, 0.25);
-                            background: linear-gradient(135deg, rgba(16, 185, 129, 0.08) 0%, rgba(16, 185, 129, 0.02) 100%), var(--page-color, #fff);
-                            box-shadow: 0 2px 8px rgba(16, 185, 129, 0.08);
+                            border-color: rgba(16, 42, 67, 0.25);
+                            background: linear-gradient(135deg, rgba(16, 42, 67, 0.08) 0%, rgba(16, 42, 67, 0.02) 100%), var(--page-color, #fff);
+                            box-shadow: 0 2px 8px rgba(16, 42, 67, 0.08);
 
                             .order-status-icon-wrap {
-                                background: #10b981;
-                                box-shadow: 0 2px 6px rgba(16, 185, 129, 0.35);
+                                background: #102A43;
+                                box-shadow: 0 2px 6px rgba(16, 42, 67, 0.35);
                             }
 
                             &:hover {
-                                border-color: rgba(16, 185, 129, 0.5);
-                                box-shadow: 0 6px 16px rgba(16, 185, 129, 0.16);
+                                border-color: rgba(16, 42, 67, 0.5);
+                                box-shadow: 0 6px 16px rgba(16, 42, 67, 0.16);
                             }
                         }
 
                         &.status-completed {
-                            border-color: rgba(22, 163, 74, 0.25);
-                            background: linear-gradient(135deg, rgba(22, 163, 74, 0.08) 0%, rgba(22, 163, 74, 0.02) 100%), var(--page-color, #fff);
-                            box-shadow: 0 2px 8px rgba(22, 163, 74, 0.08);
+                            border-color: rgba(16, 42, 67, 0.25);
+                            background: linear-gradient(135deg, rgba(16, 42, 67, 0.08) 0%, rgba(16, 42, 67, 0.02) 100%), var(--page-color, #fff);
+                            box-shadow: 0 2px 8px rgba(16, 42, 67, 0.08);
 
                             .order-status-icon-wrap {
-                                background: #16a34a;
-                                box-shadow: 0 2px 6px rgba(22, 163, 74, 0.35);
+                                background: #102A43;
+                                box-shadow: 0 2px 6px rgba(16, 42, 67, 0.35);
                             }
 
                             &:hover {
-                                border-color: rgba(22, 163, 74, 0.5);
-                                box-shadow: 0 6px 16px rgba(22, 163, 74, 0.16);
+                                border-color: rgba(16, 42, 67, 0.5);
+                                box-shadow: 0 6px 16px rgba(16, 42, 67, 0.16);
                             }
                         }
 
                         &.status-delivered {
-                            border-color: rgba(5, 150, 105, 0.25);
-                            background: linear-gradient(135deg, rgba(5, 150, 105, 0.08) 0%, rgba(5, 150, 105, 0.02) 100%), var(--page-color, #fff);
-                            box-shadow: 0 2px 8px rgba(5, 150, 105, 0.08);
+                            border-color: rgba(16, 42, 67, 0.25);
+                            background: linear-gradient(135deg, rgba(16, 42, 67, 0.08) 0%, rgba(16, 42, 67, 0.02) 100%), var(--page-color, #fff);
+                            box-shadow: 0 2px 8px rgba(16, 42, 67, 0.08);
 
                             .order-status-icon-wrap {
-                                background: #059669;
-                                box-shadow: 0 2px 6px rgba(5, 150, 105, 0.35);
+                                background: #1D4268;
+                                box-shadow: 0 2px 6px rgba(16, 42, 67, 0.35);
                             }
 
                             &:hover {
-                                border-color: rgba(5, 150, 105, 0.5);
-                                box-shadow: 0 6px 16px rgba(5, 150, 105, 0.16);
+                                border-color: rgba(16, 42, 67, 0.5);
+                                box-shadow: 0 6px 16px rgba(16, 42, 67, 0.16);
                             }
                         }
 
@@ -1170,33 +1170,33 @@
                     }
 
                     &.payment-status-info-card {
-                        border-color: rgba(16, 185, 129, 0.25);
-                        background: linear-gradient(135deg, rgba(16, 185, 129, 0.08) 0%, rgba(16, 185, 129, 0.02) 100%), var(--page-color, #fff);
-                        box-shadow: 0 2px 8px rgba(16, 185, 129, 0.08);
+                        border-color: rgba(16, 42, 67, 0.25);
+                        background: linear-gradient(135deg, rgba(16, 42, 67, 0.08) 0%, rgba(16, 42, 67, 0.02) 100%), var(--page-color, #fff);
+                        box-shadow: 0 2px 8px rgba(16, 42, 67, 0.08);
 
                         .payment-status-icon-wrap {
-                            background: #10b981;
-                            box-shadow: 0 2px 6px rgba(16, 185, 129, 0.35);
+                            background: #102A43;
+                            box-shadow: 0 2px 6px rgba(16, 42, 67, 0.35);
                         }
 
                         &:hover {
-                            border-color: rgba(16, 185, 129, 0.5);
-                            box-shadow: 0 6px 16px rgba(16, 185, 129, 0.16);
+                            border-color: rgba(16, 42, 67, 0.5);
+                            box-shadow: 0 6px 16px rgba(16, 42, 67, 0.16);
                         }
 
                         &.status-paid {
-                            border-color: rgba(16, 185, 129, 0.25);
-                            background: linear-gradient(135deg, rgba(16, 185, 129, 0.08) 0%, rgba(16, 185, 129, 0.02) 100%), var(--page-color, #fff);
-                            box-shadow: 0 2px 8px rgba(16, 185, 129, 0.08);
+                            border-color: rgba(16, 42, 67, 0.25);
+                            background: linear-gradient(135deg, rgba(16, 42, 67, 0.08) 0%, rgba(16, 42, 67, 0.02) 100%), var(--page-color, #fff);
+                            box-shadow: 0 2px 8px rgba(16, 42, 67, 0.08);
 
                             .payment-status-icon-wrap {
-                                background: #10b981;
-                                box-shadow: 0 2px 6px rgba(16, 185, 129, 0.35);
+                                background: #102A43;
+                                box-shadow: 0 2px 6px rgba(16, 42, 67, 0.35);
                             }
 
                             &:hover {
-                                border-color: rgba(16, 185, 129, 0.5);
-                                box-shadow: 0 6px 16px rgba(16, 185, 129, 0.16);
+                                border-color: rgba(16, 42, 67, 0.5);
+                                box-shadow: 0 6px 16px rgba(16, 42, 67, 0.16);
                             }
                         }
 
@@ -1380,7 +1380,7 @@
                 }
 
                 &.completed {
-                    background-color: #16a34a;
+                    background-color: #102A43;
                 }
 
                 &.pending {
@@ -1392,7 +1392,7 @@
                 }
 
                 &.ready-to-serve {
-                    background-color: #10b981;
+                    background-color: #102A43;
                 }
 
                 &.open {
@@ -1420,12 +1420,12 @@
                 }
 
                 &.delivered {
-                    background-color: #059669;
+                    background-color: #1D4268;
                 }
 
                 &.paid {
                     min-width: 80px;
-                    background-color: #10b981;
+                    background-color: #102A43;
                 }
 
                 &.unpaid {
@@ -1700,9 +1700,9 @@
                 margin: 0 0 20px;
                 padding: 12px 14px;
                 border-radius: 12px;
-                border: 1px solid rgba(16, 185, 129, 0.22);
-                background: linear-gradient(135deg, rgba(16, 185, 129, 0.08) 0%, rgba(16, 185, 129, 0.02) 100%);
-                box-shadow: 0 2px 8px rgba(16, 185, 129, 0.08);
+                border: 1px solid rgba(16, 42, 67, 0.22);
+                background: linear-gradient(135deg, rgba(16, 42, 67, 0.08) 0%, rgba(16, 42, 67, 0.02) 100%);
+                box-shadow: 0 2px 8px rgba(16, 42, 67, 0.08);
 
                 .dining-areas-grid {
                     display: grid;
@@ -1721,7 +1721,7 @@
 
                 .dining-area-pill-card {
                     background: var(--page-color, #ffffff);
-                    border: 1px solid rgba(16, 185, 129, 0.22);
+                    border: 1px solid rgba(16, 42, 67, 0.22);
                     border-radius: 10px;
                     padding: 12px 14px;
                     display: flex;
@@ -1731,8 +1731,8 @@
                     transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
 
                     &:hover {
-                        border-color: rgba(16, 185, 129, 0.45);
-                        box-shadow: 0 3px 10px rgba(16, 185, 129, 0.12);
+                        border-color: rgba(16, 42, 67, 0.45);
+                        box-shadow: 0 3px 10px rgba(16, 42, 67, 0.12);
                         transform: translateY(-1px);
                     }
 
@@ -1742,7 +1742,7 @@
                         justify-content: space-between;
                         gap: 8px;
                         padding-bottom: 6px;
-                        border-bottom: 1px dashed rgba(16, 185, 129, 0.2);
+                        border-bottom: 1px dashed rgba(16, 42, 67, 0.2);
                     }
 
 
@@ -1770,23 +1770,23 @@
                     align-items: center;
                     gap: 5px;
                     padding: 5px 11px;
-                    background: rgba(16, 185, 129, 0.08);
-                    border: 1px solid rgba(16, 185, 129, 0.28);
+                    background: rgba(16, 42, 67, 0.08);
+                    border: 1px solid rgba(16, 42, 67, 0.28);
                     border-radius: 8px;
                     font-size: 0.85rem;
                     font-weight: 600;
-                    color: #065f46;
+                    color: #0B1E30;
                     transition: all 0.15s ease;
 
                     &:hover {
-                        background: rgba(16, 185, 129, 0.16);
-                        border-color: rgba(16, 185, 129, 0.5);
+                        background: rgba(16, 42, 67, 0.16);
+                        border-color: rgba(16, 42, 67, 0.5);
                         transform: translateY(-1px);
                     }
 
                     .table-chip-icon {
                         font-size: 15px !important;
-                        color: #10b981;
+                        color: #102A43;
                         flex-shrink: 0;
                     }
 
@@ -1991,11 +1991,11 @@
                         }
 
                         &.ready-to-serve {
-                            background-color: #10b981;
+                            background-color: #102A43;
                         }
 
                         &.completed {
-                            background-color: #16a34a;
+                            background-color: #102A43;
                         }
 
                         &.cancelled {
@@ -2073,7 +2073,7 @@
                         }
 
                         &.is-veg::before {
-                            background: #16a34a;
+                            background: #102A43;
                         }
 
                         &.is-nonveg::before {
@@ -2346,7 +2346,7 @@
                                     width: 7px;
                                     height: 7px;
                                     border-radius: 50%;
-                                    background: #16a34a;
+                                    background: #102A43;
                                     flex-shrink: 0;
                                 }
 
@@ -2603,7 +2603,7 @@
                             gap: 0.5rem;
 
                             .section-header-icon {
-                                color: #028802;
+                                color: #102A43;
                                 font-size: 1.25rem;
                             }
 
@@ -2699,21 +2699,21 @@
                                 }
 
                                 &.discount-row {
-                                    color: #059669;
+                                    color: #1D4268;
 
                                     .label {
-                                        color: #059669;
+                                        color: #1D4268;
                                         font-weight: 700;
 
                                         .rate-badge {
-                                            color: #047857;
-                                            background: #dcfce7;
+                                            color: #0B1E30;
+                                            background: #EEF3F8;
                                             font-weight: 700;
                                         }
                                     }
 
                                     .value {
-                                        color: #059669;
+                                        color: #1D4268;
                                         font-weight: 700;
                                     }
 
@@ -2912,15 +2912,15 @@
                             .bill-grand-total {
                                 margin-top: 0.35rem;
                                 padding: 0.85rem 1rem;
-                                background: linear-gradient(135deg, #f0fdf4 0%, #ecfdf5 100%);
-                                border: 1px solid #bbf7d0;
+                                background: linear-gradient(135deg, #f0fdf4 0%, #F7F5EF 100%);
+                                border: 1px solid #D8E2EC;
                                 border-radius: 12px;
                                 display: flex;
                                 align-items: center;
                                 justify-content: space-between;
                                 width: 100%;
                                 box-sizing: border-box;
-                                box-shadow: 0 1px 3px rgba(2, 136, 2, 0.05);
+                                box-shadow: 0 1px 3px rgba(16, 42, 67, 0.05);
 
                                 .grand-label {
                                     display: flex;
@@ -2932,8 +2932,8 @@
                                         width: 32px;
                                         height: 32px;
                                         border-radius: 8px;
-                                        background: #dcfce7;
-                                        color: #028802;
+                                        background: #EEF3F8;
+                                        color: #102A43;
                                         display: flex;
                                         align-items: center;
                                         justify-content: center;
@@ -2955,7 +2955,7 @@
                                 .grand-value {
                                     font-size: 1.35rem;
                                     font-weight: 800;
-                                    color: #028802;
+                                    color: #102A43;
                                     letter-spacing: -0.01em;
                                     font-variant-numeric: tabular-nums;
                                     text-align: end;
@@ -3182,7 +3182,7 @@
 }
 
 .bill-row--coupon-emerald {
-    color: #059669;
+    color: #1D4268;
 }
 
 .bill-row--loyalty-amber {
@@ -3238,8 +3238,8 @@
         .bill-payment-card-badge {
             font-size: 0.7rem;
             font-weight: 700;
-            color: #028802;
-            background: #dcfce7;
+            color: #102A43;
+            background: #EEF3F8;
             padding: 0.12rem 0.5rem;
             border-radius: 999px;
             line-height: 1.2;
@@ -3340,7 +3340,7 @@
         justify-content: space-between;
         gap: 0.65rem;
         font-size: 0.84rem;
-        color: #15803d;
+        color: #0B1E30;
         font-weight: 600;
 
         &.has-divider {
@@ -3355,7 +3355,7 @@
 
             .payment-row-icon {
                 font-size: 0.98rem;
-                color: #15803d;
+                color: #0B1E30;
                 flex-shrink: 0;
             }
         }
@@ -3458,11 +3458,11 @@
 
         &--earned {
             .loyalty-row-icon {
-                color: #15803d;
+                color: #0B1E30;
             }
 
             .loyalty-row-value {
-                color: #15803d;
+                color: #0B1E30;
             }
         }
     }

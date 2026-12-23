@@ -240,7 +240,7 @@
 
         &.new {
             background-color: #d1fae5;
-            color: #065f46;
+            color: #0B1E30;
         }
         &.good {
             background-color: #e0f2fe;
@@ -269,9 +269,9 @@
         text-transform: capitalize;
 
         &.in_use {
-            background-color: #ecfdf5;
-            color: #047857;
-            border-color: #a7f3d0;
+            background-color: #F7F5EF;
+            color: #0B1E30;
+            border-color: #DFC48C;
         }
         &.in_storage {
             background-color: #eff6ff;
@@ -296,8 +296,8 @@
         }
         &.received {
             background-color: #f0fdf4;
-            color: #15803d;
-            border-color: #bbf7d0;
+            color: #0B1E30;
+            border-color: #D8E2EC;
         }
         &.cancelled {
             background-color: #fef2f2;
@@ -305,9 +305,9 @@
             border-color: #fecaca;
         }
         &.active {
-            background-color: #ecfdf5;
-            color: #047857;
-            border-color: #a7f3d0;
+            background-color: #F7F5EF;
+            color: #0B1E30;
+            border-color: #DFC48C;
         }
         &.inactive {
             background-color: #f3f4f6;
@@ -320,9 +320,9 @@
             border-color: #bfdbfe;
         }
         &.completed {
-            background-color: #ecfdf5;
-            color: #047857;
-            border-color: #a7f3d0;
+            background-color: #F7F5EF;
+            color: #0B1E30;
+            border-color: #DFC48C;
         }
         &.damaged {
             background-color: #fee2e2;

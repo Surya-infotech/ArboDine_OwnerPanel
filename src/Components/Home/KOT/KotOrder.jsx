@@ -99,8 +99,8 @@ const KotOrder = () => {
                         xmlns="http://www.w3.org/2000/svg"
                         className="diet-svg"
                     >
-                        <rect x="1" y="1" width="14" height="14" rx="3" stroke="#2e7d32" strokeWidth="1.6" fill="#ffffff" />
-                        <circle cx="8" cy="8" r="3.75" fill="#2e7d32" />
+                        <rect x="1" y="1" width="14" height="14" rx="3" stroke="#102A43" strokeWidth="1.6" fill="#ffffff" />
+                        <circle cx="8" cy="8" r="3.75" fill="#102A43" />
                     </svg>
                 ) : (
                     <svg
@@ -710,10 +710,10 @@ const KotOrder = () => {
                                 role="tab"
                                 aria-selected={isSelected}
                                 className={`kds-station-chip ${isSelected ? "kds-station-chip--active" : ""}`}
-                                style={isSelected ? { borderColor: st.color || "#10b981", backgroundColor: st.color ? `${st.color}18` : "#ecfdf5" } : {}}
+                                style={isSelected ? { borderColor: st.color || "#102A43", backgroundColor: st.color ? `${st.color}18` : "#F7F5EF" } : {}}
                                 onClick={() => setSelectedStationId(String(st.stationid))}
                             >
-                                <span className="station-dot" style={{ backgroundColor: st.color || "#10b981" }} />
+                                <span className="station-dot" style={{ backgroundColor: st.color || "#102A43" }} />
                                 <span className="station-chip-title">{st.stationname}</span>
                                 {st.stationcode && <span className="station-chip-code">[{st.stationcode}]</span>}
                                 <span className="station-chip-count">({count})</span>

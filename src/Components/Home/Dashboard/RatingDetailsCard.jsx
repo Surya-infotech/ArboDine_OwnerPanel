@@ -8,7 +8,7 @@ const RatingDetailsCard = ({ averageRating, totalReviews, ratingDistribution, tr
 
     const getRatingGradient = (star) => {
         switch (star) {
-            case 5: return 'linear-gradient(90deg, #10b981 0%, #059669 100%)';
+            case 5: return 'linear-gradient(90deg, #102A43 0%, #1D4268 100%)';
             case 4: return 'linear-gradient(90deg, #84cc16 0%, #65a30d 100%)';
             case 3: return 'linear-gradient(90deg, #f59e0b 0%, #d97706 100%)';
             case 2: return 'linear-gradient(90deg, #f97316 0%, #ea580c 100%)';

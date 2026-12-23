@@ -13,8 +13,8 @@
   white-space: nowrap;
 
   &.ORDER {
-    background: #ecfdf5;
-    color: #059669;
+    background: #F7F5EF;
+    color: #1D4268;
   }
 
   &.RESERVATION {
@@ -59,8 +59,8 @@
   white-space: nowrap;
 
   &.positive {
-    background: #dcfce7;
-    color: #15803d;
+    background: #EEF3F8;
+    color: #0B1E30;
   }
 
   &.negative {
@@ -436,15 +436,15 @@
           }
 
           &--wallet {
-            border-left-color: #10b981;
+            border-left-color: #102A43;
 
             .wallet-pill-icon {
-              background: rgba(16, 185, 129, 0.12);
-              color: #059669;
+              background: rgba(16, 42, 67, 0.12);
+              color: #1D4268;
             }
 
             .pill-val {
-              color: #047857;
+              color: #0B1E30;
             }
           }
         }

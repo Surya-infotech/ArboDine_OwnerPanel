@@ -227,14 +227,14 @@
         &.positive,
         &.success,
         &.ontime {
-            border-left: 4px solid #10b981;
+            border-left: 4px solid #102A43;
             [dir="rtl"] &,
             body.rtl-mode & {
                 border-left: 1px solid var(--border-color, #e2e8f0);
-                border-right: 4px solid #10b981;
+                border-right: 4px solid #102A43;
             }
             .kpi-value {
-                color: #10b981;
+                color: #102A43;
             }
         }
 
@@ -302,18 +302,18 @@
                 }
             }
             &:nth-child(4n + 2) {
-                border-left: 4px solid #10b981;
+                border-left: 4px solid #102A43;
                 [dir="rtl"] &,
                 body.rtl-mode & {
                     border-left: 1px solid var(--border-color, #e2e8f0);
-                    border-right: 4px solid #10b981;
+                    border-right: 4px solid #102A43;
                 }
                 .kpi-icon-box {
-                    background: color-mix(in srgb, #10b981 12%, transparent);
-                    color: #059669;
+                    background: color-mix(in srgb, #102A43 12%, transparent);
+                    color: #1D4268;
                 }
                 .kpi-value {
-                    color: #10b981;
+                    color: #102A43;
                 }
             }
             &:nth-child(4n + 3) {
@@ -376,7 +376,7 @@
             }
 
             &.positive {
-                color: #10b981;
+                color: #102A43;
             }
 
             &.warning,
@@ -413,8 +413,8 @@
             &.positive,
             &.success,
             &.ontime {
-                background: color-mix(in srgb, #10b981 12%, transparent);
-                color: #059669;
+                background: color-mix(in srgb, #102A43 12%, transparent);
+                color: #1D4268;
             }
 
             &.expense,
@@ -446,8 +446,8 @@
         &.positive .kpi-icon-box,
         &.success .kpi-icon-box,
         &.ontime .kpi-icon-box {
-            background: color-mix(in srgb, #10b981 12%, transparent);
-            color: #059669;
+            background: color-mix(in srgb, #102A43 12%, transparent);
+            color: #1D4268;
         }
         &.income .kpi-value,
         &.primary .kpi-value,
@@ -455,7 +455,7 @@
         &.positive .kpi-value,
         &.success .kpi-value,
         &.ontime .kpi-value {
-            color: #10b981;
+            color: #102A43;
         }
 
         &.expense .kpi-icon-box,
@@ -558,7 +558,7 @@
         }
 
         .text-success-color {
-            color: #16a34a !important;
+            color: #102A43 !important;
         }
 
         .text-danger-color {
@@ -596,9 +596,9 @@
             &.received,
             &.completed,
             &.in_use {
-                background-color: #ecfdf5;
-                color: #047857;
-                border-color: #a7f3d0;
+                background-color: #F7F5EF;
+                color: #0B1E30;
+                border-color: #DFC48C;
             }
 
             &.negative,

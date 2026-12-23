@@ -5,18 +5,18 @@
 
     .kpi-card {
         &.income {
-            border-left: 4px solid #10b981;
+            border-left: 4px solid #102A43;
             [dir="rtl"] &,
             body.rtl-mode & {
                 border-left: 1px solid var(--border-color, #e2e8f0);
-                border-right: 4px solid #10b981;
+                border-right: 4px solid #102A43;
             }
             .kpi-icon-box {
-                background: color-mix(in srgb, #10b981 12%, transparent);
-                color: #059669;
+                background: color-mix(in srgb, #102A43 12%, transparent);
+                color: #1D4268;
             }
             .kpi-value {
-                color: #10b981;
+                color: #102A43;
             }
         }
 
@@ -37,18 +37,18 @@
         }
 
         &.balance-positive {
-            border-left: 4px solid #10b981;
+            border-left: 4px solid #102A43;
             [dir="rtl"] &,
             body.rtl-mode & {
                 border-left: 1px solid var(--border-color, #e2e8f0);
-                border-right: 4px solid #10b981;
+                border-right: 4px solid #102A43;
             }
             .kpi-icon-box {
-                background: color-mix(in srgb, #10b981 12%, transparent);
-                color: #059669;
+                background: color-mix(in srgb, #102A43 12%, transparent);
+                color: #1D4268;
             }
             .kpi-value {
-                color: #10b981;
+                color: #102A43;
             }
         }
 
@@ -182,9 +182,9 @@
             text-transform: capitalize;
 
             &.income {
-                background: #ecfdf5;
-                color: #059669;
-                border: 1px solid #a7f3d0;
+                background: #F7F5EF;
+                color: #1D4268;
+                border: 1px solid #DFC48C;
             }
 
             &.expense {
@@ -195,7 +195,7 @@
         }
 
         .text-success-color {
-            color: #059669 !important;
+            color: #1D4268 !important;
         }
 
         .text-danger-color {

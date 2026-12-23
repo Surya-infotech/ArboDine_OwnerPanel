@@ -52,8 +52,8 @@
         }
 
         .header-icon-box {
-            background: color-mix(in srgb, var(--primary-color, #10b981) 12%, transparent);
-            color: var(--primary-color, #10b981);
+            background: color-mix(in srgb, var(--primary-color, #102A43) 12%, transparent);
+            color: var(--primary-color, #102A43);
             padding: 8px;
             border-radius: 8px;
             display: flex;
@@ -277,8 +277,8 @@
         width: 34px;
         height: 34px;
         border-radius: 50%;
-        background: color-mix(in srgb, var(--primary-color, #10b981) 15%, transparent);
-        color: var(--primary-color, #10b981);
+        background: color-mix(in srgb, var(--primary-color, #102A43) 15%, transparent);
+        color: var(--primary-color, #102A43);
         display: flex;
         align-items: center;
         justify-content: center;
@@ -300,31 +300,31 @@
         align-items: center;
         gap: 6px;
         font-size: 0.78rem;
-        color: #059669;
+        color: #1D4268;
         font-weight: 700;
-        background: #ecfdf5;
+        background: #F7F5EF;
         padding: 4px 10px;
         border-radius: 20px;
-        border: 1px solid #a7f3d0;
+        border: 1px solid #DFC48C;
 
         .shift-pill-dot {
             width: 6px;
             height: 6px;
             border-radius: 50%;
-            background: #10b981;
+            background: #102A43;
         }
     }
 }
 
 // Hero Expected Cash Card
 .pos-shift-hero-card {
-    background: linear-gradient(135deg, #ecfdf5 0%, #f0fdf4 100%);
-    border: 1px solid #a7f3d0;
+    background: linear-gradient(135deg, #F7F5EF 0%, #f0fdf4 100%);
+    border: 1px solid #DFC48C;
     border-radius: 12px;
     padding: 16px 14px 12px;
     text-align: center;
     margin-bottom: 10px;
-    box-shadow: 0 2px 6px rgba(16, 185, 129, 0.06);
+    box-shadow: 0 2px 6px rgba(16, 42, 67, 0.06);
 
     .hero-badge {
         display: inline-flex;
@@ -334,7 +334,7 @@
         font-weight: 700;
         text-transform: uppercase;
         letter-spacing: 0.5px;
-        color: #047857;
+        color: #0B1E30;
         background: #ffffff;
         padding: 3px 10px;
         border-radius: 20px;
@@ -349,7 +349,7 @@
     .hero-amount {
         font-size: 2.1rem;
         font-weight: 800;
-        color: #065f46;
+        color: #0B1E30;
         letter-spacing: -0.5px;
         line-height: 1.15;
         margin: 4px 0 10px;
@@ -365,11 +365,11 @@
         background: rgba(255, 255, 255, 0.75);
         border-radius: 8px;
         font-size: 0.75rem;
-        color: #065f46;
+        color: #0B1E30;
         border: 1px solid rgba(167, 243, 208, 0.7);
 
         .chip-plus {
-            color: #059669;
+            color: #1D4268;
             font-weight: 700;
         }
 
@@ -407,8 +407,8 @@
             flex-shrink: 0;
 
             &.icon-cash {
-                background: #ecfdf5;
-                color: #059669;
+                background: #F7F5EF;
+                color: #1D4268;
             }
 
             &.icon-card {
@@ -459,7 +459,7 @@
                 white-space: nowrap;
 
                 .split-in {
-                    color: #059669;
+                    color: #1D4268;
                 }
 
                 .split-slash {
@@ -546,9 +546,9 @@
                     flex-shrink: 0;
 
                     &.badge-in {
-                        background: #ecfdf5;
-                        color: #059669;
-                        border: 1px solid #a7f3d0;
+                        background: #F7F5EF;
+                        color: #1D4268;
+                        border: 1px solid #DFC48C;
                     }
 
                     &.badge-out {
@@ -572,7 +572,7 @@
                 flex-shrink: 0;
 
                 &.amount-in {
-                    color: #059669;
+                    color: #1D4268;
                 }
 
                 &.amount-out {
@@ -628,8 +628,8 @@
             border-radius: 6px;
 
             &.is-balanced {
-                background-color: #ecfdf5;
-                color: #059669;
+                background-color: #F7F5EF;
+                color: #1D4268;
             }
 
             &.is-surplus {
@@ -721,7 +721,7 @@
         font-size: 0.95rem;
 
         .disc-balanced {
-            color: #059669;
+            color: #1D4268;
         }
 
         .disc-surplus {
@@ -783,8 +783,8 @@
                     border-radius: 4px;
 
                     &.status-closed {
-                        background-color: #ecfdf5;
-                        color: #059669;
+                        background-color: #F7F5EF;
+                        color: #1D4268;
                     }
 
                     &.status-active {
@@ -811,7 +811,7 @@
                 gap: 12px;
 
                 .disc-balanced {
-                    color: #059669;
+                    color: #1D4268;
                     font-weight: 700;
                 }
 

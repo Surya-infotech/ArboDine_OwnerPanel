@@ -338,8 +338,8 @@
                 }
 
                 &.stat-valid {
-                    background: color-mix(in srgb, #2e7d32 15%, transparent);
-                    color: #2e7d32;
+                    background: color-mix(in srgb, #102A43 15%, transparent);
+                    color: #102A43;
                 }
 
                 &.stat-skipped {
@@ -405,7 +405,7 @@
 
                         &.veg {
                             background: rgba(46, 125, 50, 0.15);
-                            color: #2e7d32;
+                            color: #102A43;
                         }
 
                         &.nonveg {
@@ -439,7 +439,7 @@
             background: rgba(46, 125, 50, 0.08);
             border: 1px solid rgba(46, 125, 50, 0.25);
             border-radius: 8px;
-            color: #2e7d32;
+            color: #102A43;
             font-size: 0.82rem;
             display: flex;
             align-items: center;
@@ -448,7 +448,7 @@
 
             .valid-status-icon {
                 font-size: 1.1rem !important;
-                color: #2e7d32;
+                color: #102A43;
             }
         }
 
@@ -470,7 +470,7 @@
 
             &.success {
                 background: rgba(46, 125, 50, 0.12);
-                color: #2e7d32;
+                color: #102A43;
                 border: 1px solid rgba(46, 125, 50, 0.3);
             }
 

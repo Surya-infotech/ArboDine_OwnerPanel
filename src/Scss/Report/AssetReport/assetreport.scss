@@ -134,9 +134,9 @@
 
     &.in_use,
     &.completed {
-        background-color: #ecfdf5;
-        color: #047857;
-        border-color: #a7f3d0;
+        background-color: #F7F5EF;
+        color: #0B1E30;
+        border-color: #DFC48C;
     }
 
     &.in_storage,
@@ -174,9 +174,9 @@
     }
 
     &.received {
-        background-color: #ecfdf5;
-        color: #047857;
-        border-color: #a7f3d0;
+        background-color: #F7F5EF;
+        color: #0B1E30;
+        border-color: #DFC48C;
     }
 }
 
@@ -191,7 +191,7 @@
 
     &.new {
         background-color: #d1fae5;
-        color: #065f46;
+        color: #0B1E30;
     }
 
     &.good {

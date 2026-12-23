@@ -51,7 +51,7 @@
             .cfd-logo-placeholder {
                 width: 44px;
                 height: 44px;
-                background: linear-gradient(135deg, #16a34a, #059669);
+                background: linear-gradient(135deg, #102A43, #1D4268);
                 border-radius: 8px;
                 display: flex;
                 align-items: center;
@@ -143,12 +143,12 @@
                 font-weight: 600;
 
                 &.online {
-                    background: rgba(16, 185, 129, 0.15);
-                    color: #34d399;
-                    border: 1px solid rgba(16, 185, 129, 0.3);
+                    background: rgba(16, 42, 67, 0.15);
+                    color: #C6A15B;
+                    border: 1px solid rgba(16, 42, 67, 0.3);
 
                     .status-dot {
-                        color: #10b981;
+                        color: #102A43;
                         animation: pulse-dot 2s infinite;
                     }
                 }
@@ -284,10 +284,10 @@
                                 }
 
                                 &.selected {
-                                    background: rgba(16, 185, 129, 0.2) !important;
-                                    color: #34d399 !important;
+                                    background: rgba(16, 42, 67, 0.2) !important;
+                                    color: #C6A15B !important;
                                     font-weight: 700 !important;
-                                    border: 1px solid rgba(16, 185, 129, 0.35) !important;
+                                    border: 1px solid rgba(16, 42, 67, 0.35) !important;
                                 }
 
                                 .flag-icon {
@@ -460,7 +460,7 @@
 
                                     &.veg {
                                         background-color: #22c55e;
-                                        box-shadow: 0 0 6px rgba(34, 197, 94, 0.6);
+                                        box-shadow: 0 0 6px rgba(16, 42, 67, 0.6);
                                     }
 
                                     &.nonveg {
@@ -587,7 +587,7 @@
                     width: 90px;
                     height: 90px;
                     border-radius: 50%;
-                    background: rgba(34, 197, 94, 0.12);
+                    background: rgba(16, 42, 67, 0.12);
                     display: flex;
                     align-items: center;
                     justify-content: center;
@@ -637,7 +637,7 @@
 
             // SUCCESS STATE
             &.success-card {
-                background: linear-gradient(145deg, #064e3b, #022c22);
+                background: linear-gradient(145deg, #071522, #022c22);
                 align-items: center;
                 justify-content: center;
                 text-align: center;
@@ -649,14 +649,14 @@
                     width: 100px;
                     height: 100px;
                     border-radius: 50%;
-                    background: rgba(34, 197, 94, 0.2);
+                    background: rgba(16, 42, 67, 0.2);
                     display: flex;
                     align-items: center;
                     justify-content: center;
 
                     .check-icon {
                         font-size: 64px;
-                        color: #4ade80;
+                        color: #C6A15B;
                     }
                 }
 
@@ -680,7 +680,7 @@
                     .cfd-token-caption {
                         font-size: 0.9rem;
                         font-weight: 700;
-                        color: #86efac;
+                        color: #DFC48C;
                         text-transform: uppercase;
                         letter-spacing: 0.08em;
                     }
@@ -698,9 +698,9 @@
                     align-items: center;
                     padding: 6px 16px;
                     border-radius: 9999px;
-                    background: rgba(34, 197, 94, 0.22);
+                    background: rgba(16, 42, 67, 0.22);
                     border: 1px solid rgba(74, 222, 128, 0.45);
-                    color: #86efac;
+                    color: #DFC48C;
                     font-size: 0.95rem;
                     font-weight: 700;
                     margin: 0;
@@ -714,7 +714,7 @@
 
                 .cfd-success-subtext {
                     font-size: 1.1rem;
-                    color: #86efac;
+                    color: #DFC48C;
                     max-width: 400px;
                     line-height: 1.4;
                     margin: 0;
@@ -736,7 +736,7 @@
                 width: 96px;
                 height: 96px;
                 border-radius: 50%;
-                background: rgba(34, 197, 94, 0.12);
+                background: rgba(16, 42, 67, 0.12);
                 display: flex;
                 align-items: center;
                 justify-content: center;
@@ -833,7 +833,7 @@
                         font-variant-numeric: tabular-nums;
 
                         &.savings {
-                            color: #34d399;
+                            color: #C6A15B;
                             font-weight: 700;
 
                             &.membership {
@@ -1051,7 +1051,7 @@
                                 .cfd-live-qr-amount {
                                     font-size: 1.4rem;
                                     font-weight: 800;
-                                    color: #4ade80;
+                                    color: #C6A15B;
                                     font-variant-numeric: tabular-nums;
                                 }
 

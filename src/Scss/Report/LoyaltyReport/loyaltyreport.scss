@@ -21,8 +21,8 @@
     &.birthday_bonus,
     &.visit_bonus,
     &.bonus {
-        background-color: rgba(16, 185, 129, 0.14);
-        color: #059669;
+        background-color: rgba(16, 42, 67, 0.14);
+        color: #1D4268;
     }
 
     &.redeem {
@@ -230,7 +230,7 @@
             background: none;
             border: none;
             padding: 0;
-            color: var(--primary-color, #2563eb);
+            color: var(--primary-color, #102A43);
             font-weight: 600;
             cursor: pointer;
             text-decoration: none;
@@ -248,7 +248,7 @@
         }
 
         .delta-positive {
-            color: #059669;
+            color: #1D4268;
             font-weight: 700;
         }
 
@@ -338,7 +338,7 @@
                 word-break: break-word;
 
                 &.delta-positive {
-                    color: #059669;
+                    color: #1D4268;
                 }
 
                 &.delta-negative {
