@@ -1,0 +1,298 @@
+================================================================================
+SAVORYOPS — CLIENT 1 (WESOFT / WEREST) MODULES STATUS & PENDING LIST
+================================================================================
+Client Name      : Yashar Gasimov (WeSoft / WeRest) - Baku, Azerbaijan
+Agreement Ref    : SO-WLL-2026-AZ01 (2-Month Modification Commitment: 8 Weeks)
+Source Reference : SavoryOps_Feature_Verification_WeSoft_Completed.xlsx (Rows 2–46)
+Codebase Checked : SavoryOps_Server, SavoryOps_OwnerWeb, SavoryOps_AdminPanel,
+                   SavoryOps_UserWebsite, SavoryOps_UserApp,
+                   SavoryOpsEmployeeApp
+Updated On       : December 13, 2026
+Progress Summary : 40 / 45 Complete (25 Baseline + 15 Newly Built) |
+                   4 New Pending | 1 Partial Integration (Pending Client Keys)
+================================================================================
+
+
+--------------------------------------------------------------------------------
+1. COMPLETED MODULES (ADDED IN SOFTWARE & REMOVED FROM PENDING — 15 ITEMS)
+--------------------------------------------------------------------------------
+These 15 previously pending / in-progress modules have now been implemented and
+committed across the SavoryOps codebase and moved out of the Pending list:
+
+[POS & BARCODE MODULE — 2 COMPLETED (2 PENDING)]
+  1. Row 3  | Barcode scanning at POS [COMPLETED]
+            | Scope Delivered Across: SavoryOps_Server, OwnerWeb, EmployeeApp
+            | Key Implementation:
+            |   - Menu item `sku`, `barcode` & `secondaryBarcodes[]` support with
+            |     owner-level uniqueness & lookup APIs (`item-model.js`,
+            |     `item-controller.js`, `barcodeLookupHelper.js`, `menu-router.js`,
+            |     `home-router.js`).
+            |   - OwnerWeb item barcode setup (`ItemBarcodeFields.jsx`,
+            |     `barcodeUtils.js`) & POS global HID USB/Bluetooth burst scanner
+            |     + camera modal & quick-assign (`PosOrder.jsx`,
+            |     `useBarcodeScannerListener.js`, `PosBarcodeScannerModal.jsx`,
+            |     `PosAssignBarcodeModal.jsx`).
+            |   - EmployeeApp Cashier & Waiter camera + Bluetooth HID quick-scan
+            |     (`CashierMenuBrowsePanel.js`, `BarcodeScannerModal.js`,
+            |     `BarcodeQuickScanBar.js`, `barcodeLookupHelper.js`).
+
+  2. Row 4  | Weighed items sold by barcode [COMPLETED]
+            | Scope Delivered Across: SavoryOps_Server, OwnerWeb, EmployeeApp
+            | Key Implementation:
+            |   - Weight-priced menu item & branch scale settings (`pricingMode`,
+            |     `weightUnit`, `scalePluCode` in `item-model.js`,
+            |     `scaleBarcodeConfig` in `branchsetting-model.js`,
+            |     `BranchSettingsTab.jsx`).
+            |   - Unified GS1 / EAN-13 weight- & price-embedded barcode parser
+            |     (`scaleBarcodeParser.js` across Server, OwnerWeb, EmployeeApp)
+            |     + fractional billing & BOM deduction (`orderBillingRecalculator.js`,
+            |     `inventory-deduction-helper.js`, `Order-model.js`).
+            |   - Manual tare/weight entry popups (`PosWeightModal.jsx`,
+            |     `WeightEntryModal.js`) & weight formatting across KOT/Receipts.
+
+
+[INVENTORY & BARCODE OPERATIONS MODULE — 2 COMPLETED (0 PENDING)]
+  3. Row 11 | Barcode-based stock count [COMPLETED]
+            | Scope Delivered Across: SavoryOps_Server, OwnerWeb, EmployeeApp
+            | Key Implementation:
+            |   - Multi-user physical stocktake sessions with Blind Count, pack-
+            |     conversion scanning & atomic variance posting to `StockAdjustment`
+            |     & `StockLedger` (`stockcount-model.js`, `stockcount-controller.js`,
+            |     `stockCountHelper.js`, `employeepermission-model.js`,
+            |     `hrmsPermissionHelper.js`).
+            |   - OwnerWeb continuous USB/Bluetooth HID scan workspace, variance
+            |     approval & PDF report (`StockCounts.jsx`, `GetStockCounts.jsx`,
+            |     `CreateStockCountModal.jsx`, `StockCountSession.jsx`,
+            |     `stockVariancePdfGenerator.js`).
+            |   - EmployeeApp permission-gated camera stocktake with offline walk-in
+            |     chiller scan queue (`StockCountListScreen.js`,
+            |     `StockCountScanScreen.js`, `stockCountService.js`).
+
+  4. Row 12 | Barcode label printing [COMPLETED]
+            | Scope Delivered Across: SavoryOps_Server, OwnerWeb
+            | Key Implementation:
+            |   - Ingredient `barcode` & multi-pack `barcodes[]` schema & helper
+            |     (`ingredient-model.js`, `ingredient-controller.js`,
+            |     `ingredientBarcodeHelper.js`, `IngredientBarcodeFields.jsx`).
+            |   - Multi-engine Label Studio launched from Menu Items (`GetItem.jsx`),
+            |     Ingredients (`GetIngredients.jsx`), & Purchases (`PurchaseDetail.jsx`)
+            |     with thermal/A4 sheet CSS, ZPL export & Bluetooth printing
+            |     (`BarcodeLabelStudioModal.jsx`, `barcodeLabelTemplates.js`,
+            |     `barcodeLabelDrivers.js`, `bluetoothPrinter.js`).
+
+
+[CRM, LOYALTY & MEMBERSHIP MODULE — 4 COMPLETED (0 PENDING)]
+  5. Row 18 | Membership / loyalty cards [COMPLETED]
+            | Scope Delivered Across: SavoryOps_Server, OwnerWeb, UserWebsite,
+            |                         UserApp, EmployeeApp
+            | Key Implementation:
+            |   - Membership plans (Paid Subscription, Spend/Visit Milestone
+            |     tiers), perks, coupon stacking & ROI report (`Membership.jsx`,
+            |     `MembershipReport.jsx`, `membership-controller.js`).
+            |   - POS & EmployeeApp member code/QR lookup, auto perk/discount
+            |     calculation, UserWebsite & UserApp pass checkout and wallet.
+
+  6. Row 19 | Guest visit and purchase history (Customer 360) [COMPLETED]
+            | Scope Delivered Across: SavoryOps_Server, OwnerWeb, EmployeeApp
+            | Key Implementation:
+            |   - Backend Customer 360 engine (`customer360Helper.js`,
+            |     `customer-controller.js`, `Order-model.js`): segment tags
+            |     (VIP / Frequent / Dormant / New), lifetime spend, avg spend,
+            |     favorite ordered items, channel split, dietary tags, birthday/
+            |     anniversary, internal notes, and paginated unified timeline
+            |     (Orders, Reservations, Memberships, Reviews).
+            |   - OwnerWeb unified CRM (`Customer360Profile.jsx`, PDF export via
+            |     `customer360PdfGenerator.js`, `GetCustomer.jsx`,
+            |     `GetCustomerFrequencyreport.jsx`, `PosOrder.jsx` guest badge).
+            |   - EmployeeApp guest insights (`GuestInsightStrip.js`) live on
+            |     Cashier Checkout, Order Details, Waiter Bill, & Host screens.
+
+
+  7. Row 17 | Loyalty points and redemption [COMPLETED]
+            | Scope Delivered Across: SavoryOps_Server, AdminPanel, OwnerWeb,
+            |                         UserWebsite, UserApp, EmployeeApp
+            | Key Implementation:
+            |   - Configurable earn/redeem points engine, tier multipliers,
+            |     expiry & audit ledger (`reward-program-model.js`,
+            |     `reward-ledger-model.js`, `reward-controller.js`,
+            |     `rewardValidator.js`, `rewardCronService.js`).
+            |   - Super Admin `modules.rewards` plan gating (`plan-model.js`),
+            |     OwnerWeb management & BI (`Rewards.jsx`, `RewardsSettings.jsx`,
+            |     `LoyaltyReport.jsx`, `PosOrder.jsx`), and POS/EmployeeApp
+            |     loyalty visibility (`OrderBillDetails.js`, `GuestInsightStrip.js`).
+            |   - Customer points wallet & checkout redemption across Web & App
+            |     (`RewardsPage.jsx`, `RewardRedeemBox.jsx`, `customer-reward-controller.js`,
+            |     `website-reward-controller.js`, `RewardsWalletScreen.js`,
+            |     `RewardRedeemSection.js`).
+
+  8. Row 22 | Cashback and gift cards included in source code [COMPLETED]
+            | Scope Delivered Across: SavoryOps_Server, AdminPanel, OwnerWeb,
+            |                         UserWebsite, UserApp, EmployeeApp
+            | Key Implementation:
+            |   - Digital/physical gift cards, QR + PIN redemption, wallet balance,
+            |     & automated cashback earn/clawback rules (`giftcard-model.js`,
+            |     `giftcard-setting-model.js`, `giftcard-controller.js`,
+            |     `cashback-controller.js`, `giftCardValidator.js`,
+            |     `cashbackValidator.js`, `giftCardCronService.js`).
+            |   - Super Admin separate `modules.giftcards` & `modules.cashback`
+            |     flags (`plan-model.js`), OwnerWeb & POS bars (`GiftCards.jsx`,
+            |     `Cashback.jsx`, `PosGiftCardWalletBar.jsx`,
+            |     `CashbackWalletReport.jsx`, `GiftCardLiabilityReport.jsx`).
+            |   - Multi-channel purchase, wallet & split redemption on UserWebsite
+            |     (`GiftCardsPage.jsx`, `CashbackWalletPage.jsx`, `GiftCardWalletCheckoutBox.jsx`),
+            |     UserApp (`WalletAndGiftCardsScreen.js`, `BuyGiftCardScreen.js`,
+            |     `GiftCardWalletSection.js`), & EmployeeApp (`GiftCardWalletModal.js`).
+
+
+[STAFF, WORKFORCE & PERFORMANCE MODULE — 4 COMPLETED (0 PENDING)]
+  9. Row 23 | Employee attendance and timesheets [COMPLETED]
+            | Scope Delivered Across: SavoryOps_Server, OwnerWeb, EmployeeApp
+            | Key Implementation:
+            |   - PIN clock-in / clock-out & paid/unpaid break tracking via POS
+            |     (`PosTimeClockModal.jsx` with manager override) & EmployeeApp
+            |     (`TimeClockScreen.js`, `controllers/Employee/Attendance`).
+            |   - Owner timesheet logs, shift edits, leave requests, missing
+            |     clock-out cron (`missingClockOutCron.js`), & CSV/PDF export
+            |     (`AttendanceTimesheets.jsx`, `HRMS/attendance-controller.js`).
+
+ 10. Row 24 | Shift scheduling and working hours [COMPLETED]
+            | Scope Delivered Across: SavoryOps_Server, OwnerWeb, EmployeeApp
+            | Key Implementation:
+            |   - Weekly branch shift roster builder with shift templates,
+            |     copy-week, publish notifications, and labor-cost preview
+            |     (`ShiftSchedule.jsx`, `ShiftTemplates.jsx`, `shifts-controller.js`,
+            |     `shift-schedule-model.js`, `shift-swap-model.js`).
+            |   - EmployeeApp personal schedule & shift-swap requests
+            |     (`MyScheduleScreen.js`, `ShiftContext.js`).
+
+ 11. Row 25 | Payroll calculation [COMPLETED]
+            | Scope Delivered Across: SavoryOps_Server, OwnerWeb, EmployeeApp
+            | Key Implementation:
+            |   - Multi-mode wage engine supporting Hourly, Daily Wage & Monthly
+            |     Salary profiles, regular + overtime hours from timesheets,
+            |     unpaid leave deductions, tips & manual adjustments
+            |     (`payroll-controller.js`, `payrollHelper.js`, `staffPayHelper.js`).
+            |   - Owner payroll runs, lock/approve/mark-paid & PDF/CSV export
+            |     (`Payroll.jsx`) + EmployeeApp self-service payslip viewer &
+            |     PDF share (`MyPayslipsScreen.js`).
+
+ 12. Row 26 | Employee sales and performance analytics [COMPLETED]
+            | Scope Delivered Across: SavoryOps_Server, OwnerWeb
+            | Key Implementation:
+            |   - Complete Order Taker vs Payment Cashier attribution toggle,
+            |     role filtering (Waiters / Cashiers / Drivers), gross & net
+            |     sales, discounts issued, avg ticket size, void/refund loss
+            |     watch, worked hours & sales per labor hour (`StaffPerformance.jsx`,
+            |     `GetStaffPerformancereport.jsx`, `staffperformancereport-controller.js`,
+            |     `orderAttributionHelper.js`).
+
+
+[RESERVATIONS MODULE — 3 COMPLETED (0 PENDING)]
+ 13. Row 28 | Assign specific table to reservation [COMPLETED]
+            | Scope Delivered Across: SavoryOps_Server, OwnerWeb, UserWebsite,
+            |                         UserApp, EmployeeApp
+            | Key Implementation:
+            |   - Interactive floor plan table picker, multi-table combine,
+            |     atomic slot-locking (`withBranchTableSlotLock`), and walk-in
+            |     upcoming-booking warnings (`FloorPlanCanvas.jsx`,
+            |     `TableReservationDetails.jsx`, `reservationSlotHelper.js`).
+
+ 14. Row 29 | Open POS bill from seated reservation [COMPLETED]
+            | Scope Delivered Across: SavoryOps_Server, OwnerWeb, EmployeeApp
+            | Key Implementation:
+            |   - 1-click "Take Order in POS" from seated reservations with
+            |     pre-linked tables/guest & bidirectional order-reservation
+            |     linkage (`linkedOrderNo`, `PosOrder.jsx`, `pos-controller.js`).
+
+ 15. Row 32 | Reservation deposits and refunds [COMPLETED]
+            | Scope Delivered Across: SavoryOps_Server, OwnerWeb, UserWebsite,
+            |                         UserApp, EmployeeApp
+            | Key Implementation:
+            |   - Branch deposit rules & tiered cancellation/refund policies +
+            |     VIP membership deposit waivers (`BranchSettingsTab.jsx`,
+            |     `reservationDepositHelper.js`, `hostReservationDepositService.js`).
+            |   - Advance deposit collection via UserWebsite (`AddReservationModal.jsx`),
+            |     UserApp (`TableReservationDetails.js`), Host desk Pay-by-QR/Cash/
+            |     Card (`HostReservationModal.jsx`, `PayByQrLinkModal.js`), & expiry
+            |     hold cron (`reservationDepositCronService.js`).
+            |   - Automatic deposit deduction on linked POS bills (`PosOrder.jsx`,
+            |     `pos-controller.js`, `cart-controller.js`) + excess-deposit
+            |     refund prompts, order-void deposit reversal (`order-controller.js`),
+            |     policy refund previews (`ReservationCancelModal.jsx`), & reporting
+            |     (`ReservationDepositsSummaryBlock.jsx`).
+
+
+--------------------------------------------------------------------------------
+2. PENDING TO ADD MODULES (4 ITEMS — NOT YET BUILT)
+--------------------------------------------------------------------------------
+
+[A] POS MODULE (2 PENDING)
+  1. Row 2  | Offline POS with automatic sync
+            | Priority: CRITICAL | Type: Roadmap Commitment ($0) | ETA: 20-25 days
+            | Scope: IndexedDB (OwnerWeb) + SQLite/AsyncStorage (EmployeeApp)
+            |        offline order queue, table billing, receipt generation &
+            |        idempotent automatic batch sync on reconnect.
+
+  2. Row 6  | Item-level discount permissions
+            | Priority: HIGH | Type: Roadmap Commitment ($0) | ETA: 7-10 days
+            | Scope: Granular per-item discount caps (%/fixed) by staff role +
+            |        Manager PIN override modal + audit trail logging.
+
+
+[B] INTEGRATIONS MODULE — PAID EXTERNAL ADD-ONS (2 PENDING)
+  3. Row 34 | Azerbaijan fiscal receipt / tax integration
+            | Priority: CRITICAL | Type: Paid Customization ($800-$1,200) | ETA: 15-20 days
+            | Scope: Modular Fiscal Printing Adapter (Port 9100 / Local E-Kassa
+            |        driver for Azerbaijan tax receipt signing & fiscal QR).
+
+  4. Row 35 | Wolt integration or documented API feasibility
+            | Priority: HIGH | Type: Paid Customization ($600-$800) | ETA: 12-15 days
+            | Scope: Wolt Order Ingestion Webhooks + menu availability sync +
+            |        order accept/reject/ready status push.
+
+
+--------------------------------------------------------------------------------
+3. PARTIALLY BUILT / PENDING CLIENT CREDENTIALS (1 ITEM)
+--------------------------------------------------------------------------------
+  1. Row 36 | Local payment gateway integrations [CRITICAL — Paid ($400-$600), 10 days]
+            | Existing: Modular gateway adapter (`paymentGatewayService.js` &
+            |           `paymentgateway-controller.js`) supporting session creation,
+            |           webhook verification & automated refunds (Razorpay, Stripe,
+            |           PayPal active across Orders, Memberships & Deposits).
+            | Pending : Plug in Azerbaijan bank / wallet adapter (Kapital Bank /
+            |           BirPay, PASHA Bank / E-Point, ABB / Azericard, or m10)
+            |           once client provides sandbox merchant keys.
+
+
+--------------------------------------------------------------------------------
+4. BASELINE COMPLETE REFERENCE (25 ITEMS — PREVIOUSLY BUILT & WORKING)
+--------------------------------------------------------------------------------
+  - POS (2)           : Row 5 (Partial item refund), Row 7 (POS customer lookup)
+  - Inventory (7)     : Rows 8, 9, 10, 13, 14, 15, 16 (PO/GRN, Low-stock, CSV,
+                        Waste/loss, Adjustments, Production BOM, Transfers)
+  - CRM (2)           : Rows 20, 21 (Multi-address customer, Internal notes)
+  - Reservations (4)  : Rows 27, 30, 31, 33 (Host confirm, Override, Reports,
+                        Waitlist & notifications)
+  - Platform (10)     : Rows 37–46 (Multi-tenant DB, Self-hosting, Source code,
+                        Docs, Git, Deployment, WeRest multi-store, AI hooks)
+
+
+--------------------------------------------------------------------------------
+5. QUICK COUNT SUMMARY (45 TOTAL ITEMS: ROWS 2–46)
+--------------------------------------------------------------------------------
+  - Baseline Complete (Already in v4.0.0) .............. 25 items
+  - Newly Completed & Verified in Codebase (Dec 03-13) . 15 items (Rows 3, 4,
+                                                          11, 12, 17, 18, 19, 22,
+                                                          23, 24, 25, 26, 28, 29,
+                                                          32)
+  ------------------------------------------------------------------------------
+  - TOTAL COMPLETED MODULES ............................ 40 / 45 (88.9%)
+  ------------------------------------------------------------------------------
+  - New Pending Modules (Not Yet Built) ................  4 items (2 Core $0 +
+                                                          2 Paid External)
+  - Partial Adapter Integration (Needs Client Keys) ....  1 item  (Row 36 Paid)
+  ------------------------------------------------------------------------------
+  - TOTAL REMAINING BUILD WORK .........................  5 / 45 (2 Core + 3 Paid)
+================================================================================
+END OF MODULES LIST
+================================================================================
