@@ -66,7 +66,7 @@
                     overflow: hidden;
                     text-overflow: ellipsis;
                     line-height: 1.2;
-                    background-color: #f0fdf4;
+                    background-color: #F7F5EF;
                     color: #0B1E30;
                     border: 1px solid #D8E2EC;
                     padding: 2px 7px;
@@ -123,11 +123,11 @@
                 }
 
                 &.dine-in {
-                    background-color: #4CAF50;
+                    background-color: #102A43;
                 }
 
                 &.quick-order {
-                    background-color: #00796b;
+                    background-color: #0B1E30;
                     white-space: normal;
                     line-height: 1.25;
                 }
@@ -675,11 +675,11 @@ body.rtl-mode {
                     }
 
                     &.dine-in {
-                        background-color: #4CAF50;
+                        background-color: #102A43;
                     }
 
                     &.quick-order {
-                        background-color: #00796b;
+                        background-color: #0B1E30;
                     }
                 }
 

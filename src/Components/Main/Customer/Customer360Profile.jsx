@@ -450,7 +450,7 @@ const Customer360Profile = () => {
                         <div
                             className="membership-chip"
                             style={{
-                                backgroundColor: loyalty.activeMembership.badgeColor || "#0d9488",
+                                backgroundColor: loyalty.activeMembership.badgeColor || "#102A43",
                             }}
                         >
                             <CardMembershipOutlinedIcon fontSize="small" />

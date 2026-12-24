@@ -123,7 +123,7 @@ export default function PosSplitPaymentModal({
                           <span
                             className="insight-member-badge"
                             style={{
-                              backgroundColor: posGuestSummary.activeMembershipBadge.badgeColor || "#0d9488",
+                              backgroundColor: posGuestSummary.activeMembershipBadge.badgeColor || "#102A43",
                             }}
                           >
                             {posGuestSummary.activeMembershipBadge.badgeText || "VIP"}

@@ -331,7 +331,7 @@
 
                         &.completed .circle,
                         &.completed::after {
-                            background-color: #4CAF50;
+                            background-color: #102A43;
                         }
 
                         &.seated .circle,
@@ -410,7 +410,7 @@
                     }
 
                     &.completed {
-                        color: #4CAF50;
+                        color: #102A43;
                     }
 
                     &.seated {
@@ -862,8 +862,8 @@
                 }
 
                 &.completed {
-                    background: linear-gradient(135deg, #4CAF50 0%, #1D4268 100%);
-                    box-shadow: 0 4px 12px rgba(76, 175, 80, 0.3);
+                    background: linear-gradient(135deg, #102A43 0%, #1D4268 100%);
+                    box-shadow: 0 4px 12px rgba(16, 42, 67, 0.3);
                 }
 
                 &.seated {
@@ -980,7 +980,7 @@
                         }
 
                         &.icon-city {
-                            color: #14B8A6;
+                            color: #102A43;
                         }
 
                         &.icon-location {
@@ -1000,7 +1000,7 @@
                         }
 
                         &.icon-pos {
-                            color: #0d9488;
+                            color: #102A43;
                         }
                     }
 
@@ -1010,7 +1010,7 @@
                     }
 
                     &.detail-linked-order-row {
-                        color: #0f766e;
+                        color: #0B1E30;
                         font-weight: 700;
                     }
                 }
@@ -1167,7 +1167,7 @@
 }
 
 .assign-table-button {
-    background: linear-gradient(135deg, #0d9488 0%, #0f766e 100%) !important;
+    background: linear-gradient(135deg, #102A43 0%, #0B1E30 100%) !important;
     color: #fff !important;
     border-color: transparent !important;
 }
@@ -1241,8 +1241,8 @@
         }
 
         &.is-applied {
-            background-color: #CCFBF1;
-            color: #0F766E;
+            background-color: #D8E2EC;
+            color: #0B1E30;
         }
 
         &.is-pending {

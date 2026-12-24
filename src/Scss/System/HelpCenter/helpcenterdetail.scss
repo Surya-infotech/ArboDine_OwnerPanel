@@ -78,7 +78,7 @@
       padding: 8px 16px;
       border: none;
       border-radius: var(--radius-sm);
-      background-color: #198754;
+      background-color: #102A43;
       color: #fff;
       font-size: 0.875rem;
       font-weight: 600;
@@ -86,7 +86,7 @@
       transition: background-color 0.2s ease;
 
       &:hover:not(:disabled) {
-        background-color: #157347;
+        background-color: #0B1E30;
       }
 
       &:disabled {
@@ -381,7 +381,7 @@
       }
 
       &.status-resolved {
-        background-color: #198754;
+        background-color: #102A43;
       }
 
       &.status-default {

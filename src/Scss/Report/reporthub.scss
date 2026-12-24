@@ -135,7 +135,7 @@
                 }
 
                 &.finance {
-                    border-left: 4px solid #0d9488;
+                    border-left: 4px solid #102A43;
                 }
 
                 .category-card-header {
@@ -198,8 +198,8 @@
                             }
 
                             &.finance {
-                                background: color-mix(in srgb, #0d9488 12%, transparent);
-                                color: #0f766e;
+                                background: color-mix(in srgb, #102A43 12%, transparent);
+                                color: #0B1E30;
                             }
 
                             .category-icon {
@@ -292,8 +292,8 @@
                             }
 
                             &.finance {
-                                background: color-mix(in srgb, #0d9488 12%, transparent);
-                                color: #0f766e;
+                                background: color-mix(in srgb, #102A43 12%, transparent);
+                                color: #0B1E30;
                             }
 
                             .report-item-icon {
@@ -403,15 +403,15 @@
                     }
 
                     &.finance:hover {
-                        border-color: color-mix(in srgb, #0d9488 45%, transparent);
-                        background: color-mix(in srgb, #0d9488 4%, transparent);
+                        border-color: color-mix(in srgb, #102A43 45%, transparent);
+                        background: color-mix(in srgb, #102A43 4%, transparent);
 
                         .report-item-title {
-                            color: #0f766e;
+                            color: #0B1E30;
                         }
 
                         .report-item-arrow {
-                            color: #0f766e;
+                            color: #0B1E30;
                         }
                     }
                 }

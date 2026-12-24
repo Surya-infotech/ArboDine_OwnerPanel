@@ -404,7 +404,7 @@
                         }
 
                         &.veg {
-                            background: rgba(46, 125, 50, 0.15);
+                            background: rgba(16, 42, 67, 0.15);
                             color: #102A43;
                         }
 
@@ -436,8 +436,8 @@
         .import-all-valid-box {
             margin-top: 12px;
             padding: 10px 14px;
-            background: rgba(46, 125, 50, 0.08);
-            border: 1px solid rgba(46, 125, 50, 0.25);
+            background: rgba(16, 42, 67, 0.08);
+            border: 1px solid rgba(16, 42, 67, 0.25);
             border-radius: 8px;
             color: #102A43;
             font-size: 0.82rem;
@@ -469,9 +469,9 @@
             }
 
             &.success {
-                background: rgba(46, 125, 50, 0.12);
+                background: rgba(16, 42, 67, 0.12);
                 color: #102A43;
-                border: 1px solid rgba(46, 125, 50, 0.3);
+                border: 1px solid rgba(16, 42, 67, 0.3);
             }
 
             &.error {

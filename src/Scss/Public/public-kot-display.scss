@@ -213,12 +213,12 @@ body:has(.public-kot-page) {
 }
 
 .public-kot-column--ready-to-serve {
-  border-left-color: #4caf50;
+  border-left-color: #102A43;
 
   [dir="rtl"] &,
   body.rtl-mode & {
     border-left-color: var(--border-color);
-    border-right-color: #4caf50;
+    border-right-color: #102A43;
   }
 }
 
@@ -342,11 +342,11 @@ body:has(.public-kot-page) {
         }
 
         &.dine-in {
-          background-color: #4CAF50;
+          background-color: #102A43;
         }
 
         &.quick-order {
-          background-color: #00796b;
+          background-color: #0B1E30;
         }
       }
     }
@@ -1275,7 +1275,7 @@ body:has(.public-kot-page) {
     }
 
     &--complete {
-      background: linear-gradient(135deg, #0d9488, #0f766e);
+      background: linear-gradient(135deg, #102A43, #0B1E30);
     }
   }
 }
@@ -1498,11 +1498,11 @@ body:has(.public-kot-page) {
       }
 
       &.dine-in {
-        background-color: #4caf50;
+        background-color: #102A43;
       }
 
       &.quick-order {
-        background-color: #00796b;
+        background-color: #0B1E30;
       }
     }
   }
@@ -1664,11 +1664,11 @@ body:has(.public-kot-page) {
           }
 
           &.dine-in {
-            background-color: #4CAF50;
+            background-color: #102A43;
           }
 
           &.quick-order {
-            background-color: #00796b;
+            background-color: #0B1E30;
           }
         }
 

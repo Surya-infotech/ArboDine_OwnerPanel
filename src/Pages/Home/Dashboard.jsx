@@ -672,7 +672,7 @@ const Dashboard = () => {
         "pick up": "#ec4899",
         "pick-up": "#ec4899",
     };
-    const PIE_FALLBACK_COLORS = ["#102A43", "#3b82f6", "#f59e0b", "#8b5cf6", "#ec4899", "#06b6d4", "#f97316", "#6366f1", "#14b8a6"];
+    const PIE_FALLBACK_COLORS = ["#102A43", "#3b82f6", "#f59e0b", "#8b5cf6", "#ec4899", "#06b6d4", "#f97316", "#6366f1", "#102A43"];
 
     const normalizeOrderTypeKey = (type) =>
         String(type ?? "").trim().toLowerCase().replace(/\s+/g, " ");

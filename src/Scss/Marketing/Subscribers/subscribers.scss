@@ -41,7 +41,7 @@
                     &:hover {
                         background-color: color-mix(in srgb, var(--primary-color, #102A43) 85%, black);
                         transform: translateY(-1px);
-                        box-shadow: 0 4px 10px rgba(46, 125, 50, 0.25);
+                        box-shadow: 0 4px 10px rgba(16, 42, 67, 0.25);
                     }
 
                     &:active {
@@ -140,7 +140,7 @@
         &:hover {
             background-color: color-mix(in srgb, var(--primary-color, #102A43) 85%, black);
             transform: translateY(-1px);
-            box-shadow: 0 4px 10px rgba(46, 125, 50, 0.25);
+            box-shadow: 0 4px 10px rgba(16, 42, 67, 0.25);
         }
 
         &:active {

@@ -169,7 +169,7 @@
 
                         &.delivered .circle,
                         &.delivered::after {
-                            background-color: #4caf50;
+                            background-color: #102A43;
                         }
 
                         &.preparing .circle,
@@ -189,7 +189,7 @@
 
                         &.completed .circle,
                         &.completed::after {
-                            background-color: #4caf50;
+                            background-color: #102A43;
                         }
 
                         &.confirmed .circle,
@@ -199,17 +199,17 @@
 
                         &.ready-to-serve .circle,
                         &.ready-to-serve::after {
-                            background-color: #4CAF50;
+                            background-color: #102A43;
                         }
 
                         &.paid .circle,
                         &.paid::after {
-                            background-color: #4caf50;
+                            background-color: #102A43;
                         }
 
                         &.payment-confirmed .circle,
                         &.payment-confirmed::after {
-                            background-color: #4caf50;
+                            background-color: #102A43;
                         }
 
                         &.unpaid .circle,
@@ -312,7 +312,7 @@
                     &.ready-to-serve,
                     &.paid,
                     &.payment-confirmed {
-                        color: #4CAF50;
+                        color: #102A43;
                     }
 
                     &.items-added {
@@ -833,7 +833,7 @@
                     }
 
                     &.quick-order {
-                        background-color: #0d9488;
+                        background-color: #102A43;
                         white-space: normal;
                         line-height: 1.25;
                     }
@@ -991,18 +991,18 @@
                     }
 
                     &.payment-info-card {
-                        border-color: rgba(13, 148, 136, 0.25);
-                        background: linear-gradient(135deg, rgba(13, 148, 136, 0.08) 0%, rgba(13, 148, 136, 0.02) 100%), var(--page-color, #fff);
-                        box-shadow: 0 2px 8px rgba(13, 148, 136, 0.08);
+                        border-color: rgba(16, 42, 67, 0.25);
+                        background: linear-gradient(135deg, rgba(16, 42, 67, 0.08) 0%, rgba(16, 42, 67, 0.02) 100%), var(--page-color, #fff);
+                        box-shadow: 0 2px 8px rgba(16, 42, 67, 0.08);
 
                         .payment-icon-wrap {
-                            background: #0d9488;
-                            box-shadow: 0 2px 6px rgba(13, 148, 136, 0.35);
+                            background: #102A43;
+                            box-shadow: 0 2px 6px rgba(16, 42, 67, 0.35);
                         }
 
                         &:hover {
-                            border-color: rgba(13, 148, 136, 0.5);
-                            box-shadow: 0 6px 16px rgba(13, 148, 136, 0.16);
+                            border-color: rgba(16, 42, 67, 0.5);
+                            box-shadow: 0 6px 16px rgba(16, 42, 67, 0.16);
                         }
                     }
 
@@ -1463,13 +1463,13 @@
                 }
 
                 &.dine-in {
-                    background-color: #4CAF50;
+                    background-color: #102A43;
                     width: 100px;
                     margin-left: 10px;
                 }
 
                 &.quick-order {
-                    background-color: #00796b;
+                    background-color: #0B1E30;
                     width: auto;
                     min-width: 100px;
                     max-width: 180px;
@@ -2718,19 +2718,19 @@
                                     }
 
                                     &.membership-discount-row {
-                                        color: #0d9488;
+                                        color: #102A43;
 
                                         .label {
-                                            color: #0d9488;
+                                            color: #102A43;
 
                                             .rate-badge {
-                                                color: #0f766e;
-                                                background: #ccfbf1;
+                                                color: #0B1E30;
+                                                background: #D8E2EC;
                                             }
                                         }
 
                                         .value {
-                                            color: #0d9488;
+                                            color: #102A43;
                                         }
                                     }
                                 }
@@ -2912,7 +2912,7 @@
                             .bill-grand-total {
                                 margin-top: 0.35rem;
                                 padding: 0.85rem 1rem;
-                                background: linear-gradient(135deg, #f0fdf4 0%, #F7F5EF 100%);
+                                background: linear-gradient(135deg, #F7F5EF 0%, #F7F5EF 100%);
                                 border: 1px solid #D8E2EC;
                                 border-radius: 12px;
                                 display: flex;
@@ -2968,8 +2968,8 @@
                                 margin-top: 0.45rem;
                                 padding: 0.75rem 1rem;
                                 border-radius: 10px;
-                                border: 1px solid #99f6e4;
-                                background: linear-gradient(135deg, #f0fdfa 0%, #ccfbf1 100%);
+                                border: 1px solid #D8E2EC;
+                                background: linear-gradient(135deg, #F7F5EF 0%, #D8E2EC 100%);
                                 display: flex;
                                 flex-direction: column;
                                 gap: 0.35rem;
@@ -2983,7 +2983,7 @@
                                 }
 
                                 .deposit-deduct-row {
-                                    color: #0f766e;
+                                    color: #0B1E30;
                                     font-weight: 600;
                                 }
 
@@ -2992,7 +2992,7 @@
                                     font-size: 1rem;
                                     font-weight: 800;
                                     padding-top: 0.3rem;
-                                    border-top: 1px dashed rgba(13, 148, 136, 0.35);
+                                    border-top: 1px dashed rgba(16, 42, 67, 0.35);
                                 }
                             }
 
@@ -3070,13 +3070,13 @@
 }
 
 .completebtn {
-    background-color: #28a745 !important;
-    border-color: #28a745 !important;
+    background-color: #102A43 !important;
+    border-color: #102A43 !important;
     color: white !important;
 
     &:hover {
-        background-color: #218838 !important;
-        border-color: #1e7e34 !important;
+        background-color: #0B1E30 !important;
+        border-color: #0B1E30 !important;
     }
 
     &:disabled {
@@ -3125,7 +3125,7 @@
     input[type="checkbox"] {
         width: 16px;
         height: 16px;
-        accent-color: #0d9488;
+        accent-color: #102A43;
         cursor: pointer;
     }
 }
@@ -3137,8 +3137,8 @@
     border-radius: 999px;
     font-size: 0.72rem;
     font-weight: 600;
-    background: rgba(13, 148, 136, 0.14);
-    color: #0f766e;
+    background: rgba(16, 42, 67, 0.14);
+    color: #0B1E30;
     vertical-align: middle;
 }
 
@@ -3151,16 +3151,16 @@
 }
 
 .pay-qr-button {
-    background-color: #0d9488 !important;
-    border-color: #0d9488 !important;
+    background-color: #102A43 !important;
+    border-color: #102A43 !important;
     color: #fff !important;
     display: inline-flex;
     align-items: center;
     gap: 0.35rem;
 
     &:hover {
-        background-color: #0f766e !important;
-        border-color: #0f766e !important;
+        background-color: #0B1E30 !important;
+        border-color: #0B1E30 !important;
     }
 }
 
@@ -3272,7 +3272,7 @@
 
             .payment-row-icon {
                 font-size: 1rem;
-                color: #0d9488;
+                color: #102A43;
                 flex-shrink: 0;
             }
 
@@ -3280,9 +3280,9 @@
                 font-size: 0.72rem;
                 font-weight: 700;
                 font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-                color: #0f766e;
-                background: #f0fdfa;
-                border: 1px solid #99f6e4;
+                color: #0B1E30;
+                background: #F7F5EF;
+                border: 1px solid #D8E2EC;
                 padding: 0.08rem 0.42rem;
                 border-radius: 6px;
                 white-space: nowrap;
@@ -3291,7 +3291,7 @@
 
         .payment-row-value {
             font-weight: 700;
-            color: #0f766e;
+            color: #0B1E30;
             font-variant-numeric: tabular-nums;
             text-align: end;
             white-space: nowrap;
