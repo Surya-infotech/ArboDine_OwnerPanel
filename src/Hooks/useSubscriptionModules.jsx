@@ -107,10 +107,10 @@ const useSubscriptionModules = () => {
       };
     };
     cacheSubscribers.add(syncListener);
-    window.addEventListener("savoryops:subscription-invalidate", handleInvalidate);
+    window.addEventListener("arbodine:subscription-invalidate", handleInvalidate);
     return () => {
       cacheSubscribers.delete(syncListener);
-      window.removeEventListener("savoryops:subscription-invalidate", handleInvalidate);
+      window.removeEventListener("arbodine:subscription-invalidate", handleInvalidate);
     };
   }, [cacheKey]);
 

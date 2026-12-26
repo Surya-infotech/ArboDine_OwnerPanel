@@ -6,8 +6,8 @@ import {
 } from "../utils/secureTokenStorage";
 
 const AuthContext =
-    globalThis.__SAVORYOPS_AUTH_CONTEXT__ ||
-    (globalThis.__SAVORYOPS_AUTH_CONTEXT__ = createContext(null));
+    globalThis.__ARBODINE_AUTH_CONTEXT__ ||
+    (globalThis.__ARBODINE_AUTH_CONTEXT__ = createContext(null));
 
 const parseImpersonationFromToken = (rawToken) => {
     try {
@@ -116,7 +116,7 @@ export const AuthProvider = ({ children }) => {
             localStorage.removeItem("EMPLOYEE_ID");
             setEmployeeId("");
         }
-        window.dispatchEvent(new CustomEvent("savoryops:subscription-invalidate"));
+        window.dispatchEvent(new CustomEvent("arbodine:subscription-invalidate"));
     }, [adminTokenName, managerTokenName, idname]);
 
     useEffect(() => {
@@ -178,12 +178,12 @@ export const AuthProvider = ({ children }) => {
                     /* keep unauthenticated until login */
                 } finally {
                     if (!cancelled) {
-                        window.dispatchEvent(new CustomEvent("savoryops:verify-token-done"));
+                        window.dispatchEvent(new CustomEvent("arbodine:verify-token-done"));
                     }
                 }
             })();
         } else {
-            window.dispatchEvent(new CustomEvent("savoryops:verify-token-done"));
+            window.dispatchEvent(new CustomEvent("arbodine:verify-token-done"));
         }
 
         return () => {
@@ -208,7 +208,7 @@ export const AuthProvider = ({ children }) => {
         localStorage.removeItem("IMPERSONATED_OWNER_NAME");
         setIsImpersonated(false);
         setImpersonatedOwnerName("");
-        window.dispatchEvent(new CustomEvent("savoryops:subscription-invalidate"));
+        window.dispatchEvent(new CustomEvent("arbodine:subscription-invalidate"));
     };
 
     return (

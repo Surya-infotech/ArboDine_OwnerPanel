@@ -14,10 +14,10 @@ export const useBluetoothPrinter = (defaultBranchTitle = "ArboDine") => {
     const [bluetoothDevice, setBluetoothDevice] = useState(null);
     const [printerSession, setPrinterSession] = useState(null);
     const [savedPrinterName, setSavedPrinterName] = useState(() => {
-        return localStorage.getItem("savoryops_bt_printer_name") || "";
+        return localStorage.getItem("arbodine_bt_printer_name") || "";
     });
     const [printerName, setPrinterName] = useState(() => {
-        return localStorage.getItem("savoryops_bt_printer_name") || "";
+        return localStorage.getItem("arbodine_bt_printer_name") || "";
     });
     const [isConnecting, setIsConnecting] = useState(false);
     const [printerMessage, setPrinterMessage] = useState("");
@@ -31,9 +31,9 @@ export const useBluetoothPrinter = (defaultBranchTitle = "ArboDine") => {
     // Auto-reconnect to a saved printer
     const attemptReconnect = useCallback(async () => {
         const shouldAutoConnect =
-            localStorage.getItem("savoryops_bt_printer_autoconnect") === "true";
-        const savedName = localStorage.getItem("savoryops_bt_printer_name");
-        const savedId = localStorage.getItem("savoryops_bt_printer_id");
+            localStorage.getItem("arbodine_bt_printer_autoconnect") === "true";
+        const savedName = localStorage.getItem("arbodine_bt_printer_name");
+        const savedId = localStorage.getItem("arbodine_bt_printer_id");
 
         if (!shouldAutoConnect || !isBluetoothSupported()) {
             setIsConnecting(false);
@@ -108,7 +108,7 @@ export const useBluetoothPrinter = (defaultBranchTitle = "ArboDine") => {
     useEffect(() => {
         let isMounted = true;
         const initConnect = async () => {
-            if (localStorage.getItem("savoryops_bt_printer_autoconnect") === "true") {
+            if (localStorage.getItem("arbodine_bt_printer_autoconnect") === "true") {
                 const session = await attemptReconnect();
                 if (!session && isMounted) {
                     const onUserTap = async () => {
@@ -145,8 +145,8 @@ export const useBluetoothPrinter = (defaultBranchTitle = "ArboDine") => {
             let targetDevice = null;
             if (preferSaved) {
                 const prevDevices = await getPreviousBluetoothDevices();
-                const savedId = localStorage.getItem("savoryops_bt_printer_id");
-                const sName = localStorage.getItem("savoryops_bt_printer_name");
+                const savedId = localStorage.getItem("arbodine_bt_printer_id");
+                const sName = localStorage.getItem("arbodine_bt_printer_name");
                 targetDevice =
                     prevDevices.find((d) => d.id === savedId) ||
                     prevDevices.find((d) => d.name === sName) ||
@@ -161,12 +161,12 @@ export const useBluetoothPrinter = (defaultBranchTitle = "ArboDine") => {
             setSavedPrinterName(session.name);
             setIsConnecting(false);
 
-            localStorage.setItem("savoryops_bt_printer_autoconnect", "true");
+            localStorage.setItem("arbodine_bt_printer_autoconnect", "true");
             if (session.device?.id) {
-                localStorage.setItem("savoryops_bt_printer_id", session.device.id);
+                localStorage.setItem("arbodine_bt_printer_id", session.device.id);
             }
             if (session.name) {
-                localStorage.setItem("savoryops_bt_printer_name", session.name);
+                localStorage.setItem("arbodine_bt_printer_name", session.name);
             }
 
             const modeDesc =
@@ -202,9 +202,9 @@ export const useBluetoothPrinter = (defaultBranchTitle = "ArboDine") => {
 
     // Disconnect button handler
     const handleDisconnectPrinter = () => {
-        localStorage.removeItem("savoryops_bt_printer_autoconnect");
-        localStorage.removeItem("savoryops_bt_printer_id");
-        localStorage.removeItem("savoryops_bt_printer_name");
+        localStorage.removeItem("arbodine_bt_printer_autoconnect");
+        localStorage.removeItem("arbodine_bt_printer_id");
+        localStorage.removeItem("arbodine_bt_printer_name");
         setSavedPrinterName("");
 
         if (bluetoothDevice) {
