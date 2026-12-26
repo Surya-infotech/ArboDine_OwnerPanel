@@ -198,7 +198,7 @@ export const setupForegroundNotificationListener = async (onReceive) => {
 
     // Dispatch custom window event for in-app real-time notification list refresh
     try {
-      window.dispatchEvent(new CustomEvent("savoryops_notification_received", { detail: payload }));
+      window.dispatchEvent(new CustomEvent("arbodine_notification_received", { detail: payload }));
     } catch {
       // Ignore
     }
