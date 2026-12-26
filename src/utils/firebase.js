@@ -114,7 +114,7 @@ export const requestOwnerNotificationPermission = async (token) => {
 
       if (response.ok) {
         lastRegisteredFcmToken = fcmToken;
-        localStorage.setItem("SAVORYOPS_OWNER_FCM_TOKEN", fcmToken);
+        localStorage.setItem("ARBODINE_OWNER_FCM_TOKEN", fcmToken);
       } else {
         const resData = await response.json().catch(() => ({}));
         console.warn("⚠️ [FCM] Failed to save owner token on backend:", response.status, resData);
@@ -138,7 +138,7 @@ export const requestOwnerNotificationPermission = async (token) => {
  * @param {string} token - Owner JWT token
  */
 export const removeOwnerFcmToken = async (token) => {
-  const fcmToken = localStorage.getItem("SAVORYOPS_OWNER_FCM_TOKEN");
+  const fcmToken = localStorage.getItem("ARBODINE_OWNER_FCM_TOKEN");
   if (!fcmToken) return;
 
   const backendUrl = import.meta.env.VITE_BACKEND_URL;
@@ -159,7 +159,7 @@ export const removeOwnerFcmToken = async (token) => {
       console.error("[FCM] Error removing owner FCM token:", err);
     } finally {
       lastRegisteredFcmToken = null;
-      localStorage.removeItem("SAVORYOPS_OWNER_FCM_TOKEN");
+      localStorage.removeItem("ARBODINE_OWNER_FCM_TOKEN");
     }
   }
 };

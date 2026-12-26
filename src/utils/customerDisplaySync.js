@@ -4,8 +4,8 @@
  * and cross-device network sync via backend API.
  */
 
-const getChannelName = (stationId) => `savoryops_cfd_${stationId || "default"}`;
-const getStorageKey = (stationId) => `savoryops_cfd_state_${stationId || "default"}`;
+const getChannelName = (stationId) => `arbodine_cfd_${stationId || "default"}`;
+const getStorageKey = (stationId) => `arbodine_cfd_state_${stationId || "default"}`;
 
 let channelInstance = null;
 let currentChannelId = null;
