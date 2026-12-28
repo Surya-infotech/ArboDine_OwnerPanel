@@ -326,7 +326,7 @@ const SubscriberEmailModal = ({
                                         )}
                                     </div>
                                     <div className="preview-footer-note">
-                                        &copy; {new Date().getFullYear()} ArboDine Technologies. Reply-To: info@arbodine.com
+                                        &copy; {new Date().getFullYear()} ARBORDY BUSINESS SOLUTIONS LLP. Reply-To: info@arbodine.com | +91 9028376829
                                     </div>
                                 </div>
                             )}

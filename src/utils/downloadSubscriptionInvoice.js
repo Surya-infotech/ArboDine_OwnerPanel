@@ -214,8 +214,19 @@ async function loadLogoDataUrl(logoUrl) {
     return '';
 }
 
+const DEFAULT_INVOICE_COMPANY = {
+    email: 'info@arbodine.com',
+    phone: '+91 9028376829',
+    address: 'Raghavendra Warehouse, Godown No 4, GAT Number 265, Kute Farm, Maher Sanstha Road, Manjri Khurd, Awalwadi',
+    city: 'Pune',
+    state: 'Maharashtra',
+    country: 'India',
+    postalCode: '412307',
+    copyright: '@2026 All Rights reserved',
+};
+
 async function fetchInvoiceBranding(adminPanelBackendPath) {
-    const empty = { logoUrl: '/logo.png', softwareName: 'ArboDine', primaryColor: '#102A43', company: {} };
+    const empty = { logoUrl: '/logo.png', softwareName: 'ArboDine', primaryColor: '#102A43', company: DEFAULT_INVOICE_COMPANY };
     if (!adminPanelBackendPath) return empty;
 
     try {
@@ -239,14 +250,14 @@ async function fetchInvoiceBranding(adminPanelBackendPath) {
             softwareName: 'ArboDine',
             primaryColor: '#102A43',
             company: {
-                email: general.email || '',
-                phone: general.phone || '',
-                address: general.address || '',
-                city: general.cityname || '',
-                state: general.statename || '',
-                country: general.countryname || '',
-                postalCode: general.postalcode || '',
-                copyright: general.copyright || '',
+                email: general.email || DEFAULT_INVOICE_COMPANY.email,
+                phone: general.phone || DEFAULT_INVOICE_COMPANY.phone,
+                address: general.address || DEFAULT_INVOICE_COMPANY.address,
+                city: general.cityname || DEFAULT_INVOICE_COMPANY.city,
+                state: general.statename || DEFAULT_INVOICE_COMPANY.state,
+                country: general.countryname || DEFAULT_INVOICE_COMPANY.country,
+                postalCode: general.postalcode || DEFAULT_INVOICE_COMPANY.postalCode,
+                copyright: general.copyright || DEFAULT_INVOICE_COMPANY.copyright,
             },
         };
     } catch {
