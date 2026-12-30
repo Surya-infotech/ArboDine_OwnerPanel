@@ -34,7 +34,7 @@
 
             .pay-qr-title-icon {
                 font-size: 1.85rem;
-                color: #102A43;
+                color: #9B4948;
             }
 
             h4 {
@@ -82,9 +82,9 @@
             cursor: pointer;
 
             &.active {
-                border-color: #102A43;
-                background: rgba(16, 42, 67, 0.12);
-                color: #0B1E30;
+                border-color: #9B4948;
+                background: rgba(155, 73, 72, 0.12);
+                color: #743332;
             }
         }
     }
@@ -107,11 +107,11 @@
 
         .pay-qr-success-icon {
             font-size: 2.75rem;
-            color: #102A43;
+            color: #9B4948;
         }
 
         .pay-qr-retry-btn {
-            background: #102A43;
+            background: #9B4948;
             color: #fff;
             border: none;
             border-radius: 8px;
@@ -164,7 +164,7 @@
                 padding: 0 0.75rem;
                 border-radius: 8px;
                 border: none;
-                background: #102A43;
+                background: #9B4948;
                 color: #fff;
                 font-size: 0.78rem;
                 font-weight: 600;

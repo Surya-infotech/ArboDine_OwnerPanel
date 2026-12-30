@@ -213,12 +213,12 @@ body:has(.public-kot-page) {
 }
 
 .public-kot-column--ready-to-serve {
-  border-left-color: #102A43;
+  border-left-color: #9B4948;
 
   [dir="rtl"] &,
   body.rtl-mode & {
     border-left-color: var(--border-color);
-    border-right-color: #102A43;
+    border-right-color: #9B4948;
   }
 }
 
@@ -342,11 +342,11 @@ body:has(.public-kot-page) {
         }
 
         &.dine-in {
-          background-color: #102A43;
+          background-color: #9B4948;
         }
 
         &.quick-order {
-          background-color: #0B1E30;
+          background-color: #743332;
         }
       }
     }
@@ -455,7 +455,7 @@ body:has(.public-kot-page) {
 
   &--connected {
     background: #F7F5EF;
-    color: #0B1E30;
+    color: #743332;
     border-color: #DFC48C;
   }
 
@@ -474,8 +474,8 @@ body:has(.public-kot-page) {
   display: inline-block;
 
   &--connected {
-    background-color: #102A43;
-    box-shadow: 0 0 0 0 rgba(16, 42, 67, 0.7);
+    background-color: #9B4948;
+    box-shadow: 0 0 0 0 rgba(155, 73, 72, 0.7);
     animation: btPulse 1.8s infinite;
   }
 
@@ -487,15 +487,15 @@ body:has(.public-kot-page) {
 
 @keyframes btPulse {
   0% {
-    box-shadow: 0 0 0 0 rgba(16, 42, 67, 0.7);
+    box-shadow: 0 0 0 0 rgba(155, 73, 72, 0.7);
   }
 
   70% {
-    box-shadow: 0 0 0 6px rgba(16, 42, 67, 0);
+    box-shadow: 0 0 0 6px rgba(155, 73, 72, 0);
   }
 
   100% {
-    box-shadow: 0 0 0 0 rgba(16, 42, 67, 0);
+    box-shadow: 0 0 0 0 rgba(155, 73, 72, 0);
   }
 }
 
@@ -573,8 +573,8 @@ body:has(.public-kot-page) {
 
     &.active {
       background: #F7F5EF;
-      border-color: #102A43;
-      color: #0B1E30;
+      border-color: #9B4948;
+      color: #743332;
     }
 
     &:hover:not(:disabled) {
@@ -679,8 +679,8 @@ body:has(.public-kot-page) {
 
   &--printing {
     background: #F7F5EF;
-    border-color: #102A43;
-    color: #0B1E30;
+    border-color: #9B4948;
+    color: #743332;
   }
 }
 
@@ -831,12 +831,12 @@ body:has(.public-kot-page) {
   }
 
   &--active {
-    border-color: var(--primary-color, #102A43) !important;
+    border-color: var(--primary-color, #9B4948) !important;
     background: #F7F5EF !important;
-    color: #0B1E30 !important;
+    color: #743332 !important;
 
     .station-chip-count {
-      background: #102A43;
+      background: #9B4948;
       color: #fff;
     }
   }
@@ -988,11 +988,11 @@ body:has(.public-kot-page) {
 
   &.urgency-normal {
     background: #F7F5EF;
-    color: #0B1E30;
+    color: #743332;
     border: 1px solid #DFC48C;
 
     .kds-timer-icon {
-      color: #1D4268;
+      color: #B55F5E;
     }
   }
 
@@ -1081,7 +1081,7 @@ body:has(.public-kot-page) {
         }
 
         &.checked {
-          color: #102A43;
+          color: #9B4948;
         }
 
         &.cancelled {
@@ -1271,11 +1271,11 @@ body:has(.public-kot-page) {
     }
 
     &--ready {
-      background: linear-gradient(135deg, #102A43, #1D4268);
+      background: linear-gradient(135deg, #9B4948, #B55F5E);
     }
 
     &--complete {
-      background: linear-gradient(135deg, #102A43, #0B1E30);
+      background: linear-gradient(135deg, #9B4948, #743332);
     }
   }
 }
@@ -1498,11 +1498,11 @@ body:has(.public-kot-page) {
       }
 
       &.dine-in {
-        background-color: #102A43;
+        background-color: #9B4948;
       }
 
       &.quick-order {
-        background-color: #0B1E30;
+        background-color: #743332;
       }
     }
   }
@@ -1514,7 +1514,7 @@ body:has(.public-kot-page) {
     padding: 0.4rem 0.85rem;
     border-radius: 6px;
     border: none;
-    background: var(--primary-color, #102A43);
+    background: var(--primary-color, #9B4948);
     color: #fff;
     font-size: 0.8rem;
     font-weight: 600;
@@ -1664,11 +1664,11 @@ body:has(.public-kot-page) {
           }
 
           &.dine-in {
-            background-color: #102A43;
+            background-color: #9B4948;
           }
 
           &.quick-order {
-            background-color: #0B1E30;
+            background-color: #743332;
           }
         }
 

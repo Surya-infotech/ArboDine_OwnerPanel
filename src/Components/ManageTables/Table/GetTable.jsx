@@ -24,7 +24,7 @@ const generateStyledQRCode = async (data, logoSrc) => {
     const desiredQrCodeSize = 256;
     const logoSizeRatio = 0.35;
     const logoSize = desiredQrCodeSize * logoSizeRatio;
-    const starbucksGreen = '#102A43';
+    const starbucksGreen = '#9B4948';
 
     const qrCodeBase = new QRCodeStyling({
         width: desiredQrCodeSize,

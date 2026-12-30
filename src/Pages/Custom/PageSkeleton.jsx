@@ -30,7 +30,7 @@ const PageSkeleton = ({
                     variant="circular"
                     width={9}
                     height={9}
-                    sx={{ bgcolor: 'var(--primary-color, #102A43)' }}
+                    sx={{ bgcolor: 'var(--primary-color, #9B4948)' }}
                 />
                 <Skeleton
                     animation="wave"

@@ -131,8 +131,8 @@
     }
 
     &.status-completed {
-        background: rgba(16, 42, 67, 0.14);
-        color: #0B1E30;
+        background: rgba(155, 73, 72, 0.14);
+        color: #743332;
     }
 
     &.status-cancelled {
@@ -165,7 +165,7 @@
     font-size: 13px;
 
     &.is-surplus {
-        color: #1D4268;
+        color: #B55F5E;
     }
 
     &.is-shortage {
@@ -272,8 +272,8 @@
             }
 
             &.sc-meta-chip--approved {
-                border-color: color-mix(in srgb, #102A43 35%, transparent);
-                background: rgba(16, 42, 67, 0.08);
+                border-color: color-mix(in srgb, #9B4948 35%, transparent);
+                background: rgba(155, 73, 72, 0.08);
             }
         }
     }
@@ -452,9 +452,9 @@
         gap: 8px;
 
         &.is-success {
-            background: rgba(16, 42, 67, 0.12);
-            color: #0B1E30;
-            border: 1px solid rgba(16, 42, 67, 0.3);
+            background: rgba(155, 73, 72, 0.12);
+            color: #743332;
+            border: 1px solid rgba(155, 73, 72, 0.3);
         }
 
         &.is-error {

@@ -52,8 +52,8 @@
         }
 
         .header-icon-box {
-            background: color-mix(in srgb, var(--primary-color, #102A43) 12%, transparent);
-            color: var(--primary-color, #102A43);
+            background: color-mix(in srgb, var(--primary-color, #9B4948) 12%, transparent);
+            color: var(--primary-color, #9B4948);
             padding: 8px;
             border-radius: 8px;
             display: flex;
@@ -277,8 +277,8 @@
         width: 34px;
         height: 34px;
         border-radius: 50%;
-        background: color-mix(in srgb, var(--primary-color, #102A43) 15%, transparent);
-        color: var(--primary-color, #102A43);
+        background: color-mix(in srgb, var(--primary-color, #9B4948) 15%, transparent);
+        color: var(--primary-color, #9B4948);
         display: flex;
         align-items: center;
         justify-content: center;
@@ -300,7 +300,7 @@
         align-items: center;
         gap: 6px;
         font-size: 0.78rem;
-        color: #1D4268;
+        color: #B55F5E;
         font-weight: 700;
         background: #F7F5EF;
         padding: 4px 10px;
@@ -311,7 +311,7 @@
             width: 6px;
             height: 6px;
             border-radius: 50%;
-            background: #102A43;
+            background: #9B4948;
         }
     }
 }
@@ -324,7 +324,7 @@
     padding: 16px 14px 12px;
     text-align: center;
     margin-bottom: 10px;
-    box-shadow: 0 2px 6px rgba(16, 42, 67, 0.06);
+    box-shadow: 0 2px 6px rgba(155, 73, 72, 0.06);
 
     .hero-badge {
         display: inline-flex;
@@ -334,11 +334,11 @@
         font-weight: 700;
         text-transform: uppercase;
         letter-spacing: 0.5px;
-        color: #0B1E30;
+        color: #743332;
         background: #ffffff;
         padding: 3px 10px;
         border-radius: 20px;
-        border: 1px solid #D8E2EC;
+        border: 1px solid #EAD5D5;
         margin-bottom: 6px;
 
         .hero-badge-icon {
@@ -349,7 +349,7 @@
     .hero-amount {
         font-size: 2.1rem;
         font-weight: 800;
-        color: #0B1E30;
+        color: #743332;
         letter-spacing: -0.5px;
         line-height: 1.15;
         margin: 4px 0 10px;
@@ -365,11 +365,11 @@
         background: rgba(255, 255, 255, 0.75);
         border-radius: 8px;
         font-size: 0.75rem;
-        color: #0B1E30;
+        color: #743332;
         border: 1px solid rgba(198, 161, 91, 0.7);
 
         .chip-plus {
-            color: #1D4268;
+            color: #B55F5E;
             font-weight: 700;
         }
 
@@ -408,7 +408,7 @@
 
             &.icon-cash {
                 background: #F7F5EF;
-                color: #1D4268;
+                color: #B55F5E;
             }
 
             &.icon-card {
@@ -459,7 +459,7 @@
                 white-space: nowrap;
 
                 .split-in {
-                    color: #1D4268;
+                    color: #B55F5E;
                 }
 
                 .split-slash {
@@ -547,7 +547,7 @@
 
                     &.badge-in {
                         background: #F7F5EF;
-                        color: #1D4268;
+                        color: #B55F5E;
                         border: 1px solid #DFC48C;
                     }
 
@@ -572,7 +572,7 @@
                 flex-shrink: 0;
 
                 &.amount-in {
-                    color: #1D4268;
+                    color: #B55F5E;
                 }
 
                 &.amount-out {
@@ -629,7 +629,7 @@
 
             &.is-balanced {
                 background-color: #F7F5EF;
-                color: #1D4268;
+                color: #B55F5E;
             }
 
             &.is-surplus {
@@ -721,7 +721,7 @@
         font-size: 0.95rem;
 
         .disc-balanced {
-            color: #1D4268;
+            color: #B55F5E;
         }
 
         .disc-surplus {
@@ -784,7 +784,7 @@
 
                     &.status-closed {
                         background-color: #F7F5EF;
-                        color: #1D4268;
+                        color: #B55F5E;
                     }
 
                     &.status-active {
@@ -811,7 +811,7 @@
                 gap: 12px;
 
                 .disc-balanced {
-                    color: #1D4268;
+                    color: #B55F5E;
                     font-weight: 700;
                 }
 

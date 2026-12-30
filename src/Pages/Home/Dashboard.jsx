@@ -659,9 +659,9 @@ const Dashboard = () => {
 
     // Order Types Pie Data
     const ORDER_TYPE_COLORS = {
-        "dine-in": "#102A43",
-        "dine in": "#102A43",
-        dinein: "#102A43",
+        "dine-in": "#9B4948",
+        "dine in": "#9B4948",
+        dinein: "#9B4948",
         delivery: "#3b82f6",
         takeaway: "#f59e0b",
         "take away": "#f59e0b",
@@ -672,7 +672,7 @@ const Dashboard = () => {
         "pick up": "#ec4899",
         "pick-up": "#ec4899",
     };
-    const PIE_FALLBACK_COLORS = ["#102A43", "#3b82f6", "#f59e0b", "#8b5cf6", "#ec4899", "#06b6d4", "#f97316", "#6366f1", "#102A43"];
+    const PIE_FALLBACK_COLORS = ["#9B4948", "#3b82f6", "#f59e0b", "#8b5cf6", "#ec4899", "#06b6d4", "#f97316", "#6366f1", "#9B4948"];
 
     const normalizeOrderTypeKey = (type) =>
         String(type ?? "").trim().toLowerCase().replace(/\s+/g, " ");
@@ -729,7 +729,7 @@ const Dashboard = () => {
 
     // Payment Methods Pie Data
     const PAYMENT_COLORS = {
-        Cash: "#102A43",
+        Cash: "#9B4948",
         Online: "#3b82f6",
         Card: "#8b5cf6",
         UPI: "#f59e0b",
@@ -1193,7 +1193,7 @@ const Dashboard = () => {
                                 <Legend className="chart-legend" />
                                 <Bar
                                     dataKey="Income"
-                                    fill="#102A43"
+                                    fill="#9B4948"
                                     name={translations.income}
                                     radius={[6, 6, 0, 0]}
                                     maxBarSize={32}

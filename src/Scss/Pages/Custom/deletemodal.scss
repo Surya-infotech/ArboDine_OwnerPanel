@@ -162,7 +162,7 @@
     }
 
     .delete-spinner {
-        color: var(--primary-color, #102A43) !important;
+        color: var(--primary-color, #9B4948) !important;
     }
 }
 
@@ -260,7 +260,7 @@
         background: none;
         border: none;
         padding: 0;
-        color: var(--primary-color, #102A43);
+        color: var(--primary-color, #9B4948);
         font-size: 14px;
         font-weight: 600;
         cursor: pointer;
@@ -317,8 +317,8 @@
         &.deposit_refund,
         &.release,
         &.unfreeze {
-            background: #EEF3F8;
-            color: #0B1E30;
+            background: #F8EEEE;
+            color: #743332;
         }
 
         &.redeem {

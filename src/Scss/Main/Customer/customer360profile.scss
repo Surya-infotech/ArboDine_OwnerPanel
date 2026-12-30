@@ -14,7 +14,7 @@
 
   &.ORDER {
     background: #F7F5EF;
-    color: #1D4268;
+    color: #B55F5E;
   }
 
   &.RESERVATION {
@@ -39,7 +39,7 @@
 
   &.WALLET {
     background: #F7F5EF;
-    color: #0B1E30;
+    color: #743332;
   }
 
   &.GIFTCARD {
@@ -59,8 +59,8 @@
   white-space: nowrap;
 
   &.positive {
-    background: #EEF3F8;
-    color: #0B1E30;
+    background: #F8EEEE;
+    color: #743332;
   }
 
   &.negative {
@@ -436,15 +436,15 @@
           }
 
           &--wallet {
-            border-left-color: #102A43;
+            border-left-color: #9B4948;
 
             .wallet-pill-icon {
-              background: rgba(16, 42, 67, 0.12);
-              color: #1D4268;
+              background: rgba(155, 73, 72, 0.12);
+              color: #B55F5E;
             }
 
             .pill-val {
-              color: #0B1E30;
+              color: #743332;
             }
           }
         }

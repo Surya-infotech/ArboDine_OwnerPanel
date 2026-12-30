@@ -698,8 +698,8 @@
                                     }
 
                                     &.published {
-                                        background: #EEF3F8;
-                                        color: #0B1E30;
+                                        background: #F8EEEE;
+                                        color: #743332;
                                     }
 
                                     &.swap_requested {
@@ -794,8 +794,8 @@
                             }
 
                             &.approved {
-                                background: #EEF3F8;
-                                color: #0B1E30;
+                                background: #F8EEEE;
+                                color: #743332;
                             }
 
                             &.rejected {
@@ -815,7 +815,7 @@
                                 padding: 5px 10px;
                                 font-size: 12px;
                                 font-weight: 600;
-                                background: #102A43;
+                                background: #9B4948;
                                 color: #fff;
                                 cursor: pointer;
                             }
@@ -1102,8 +1102,8 @@
         }
 
         &.approved {
-            background: #EEF3F8;
-            color: #0B1E30;
+            background: #F8EEEE;
+            color: #743332;
         }
 
         &.rejected {

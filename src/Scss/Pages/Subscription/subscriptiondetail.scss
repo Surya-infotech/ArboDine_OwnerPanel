@@ -107,9 +107,9 @@
         text-transform: capitalize;
 
         &--is-active {
-            background: color-mix(in srgb, #102A43 18%, var(--page-color));
-            color: #0B1E30;
-            border-color: color-mix(in srgb, #102A43 35%, transparent);
+            background: color-mix(in srgb, #9B4948 18%, var(--page-color));
+            color: #743332;
+            border-color: color-mix(in srgb, #9B4948 35%, transparent);
         }
 
         &--is-expired {
@@ -439,7 +439,7 @@
 
         .subscriptiondetail-module-icon {
             font-size: 1.15rem !important;
-            color: #102A43;
+            color: #9B4948;
             flex-shrink: 0;
         }
 
@@ -457,9 +457,9 @@
             border-radius: 999px;
             font-size: 0.7rem;
             font-weight: 700;
-            background: color-mix(in srgb, #102A43 12%, var(--page-color));
-            color: #0B1E30;
-            border: 1px solid color-mix(in srgb, #102A43 24%, transparent);
+            background: color-mix(in srgb, #9B4948 12%, var(--page-color));
+            color: #743332;
+            border: 1px solid color-mix(in srgb, #9B4948 24%, transparent);
         }
     }
 
@@ -508,7 +508,7 @@
         flex-shrink: 0;
 
         &.enabled {
-            color: #102A43;
+            color: #9B4948;
         }
     }
 

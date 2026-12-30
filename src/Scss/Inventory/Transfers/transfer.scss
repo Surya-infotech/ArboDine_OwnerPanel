@@ -201,7 +201,7 @@
 
                             &.received .circle,
                             &.received::after {
-                                background-color: #102A43;
+                                background-color: #9B4948;
                             }
 
                             &.cancelled .circle,
@@ -265,7 +265,7 @@
                         }
 
                         &.received {
-                            color: #102A43;
+                            color: #9B4948;
                         }
 
                         &.cancelled {
@@ -335,11 +335,11 @@
 
                         &.bulk-accept {
                             background-color: #F7F5EF;
-                            color: #1D4268;
+                            color: #B55F5E;
                             border-color: #DFC48C;
 
                             &:hover {
-                                background-color: #1D4268;
+                                background-color: #B55F5E;
                                 color: white;
                             }
                         }
@@ -414,12 +414,12 @@
 
                 &.accept {
                     background-color: #F7F5EF;
-                    color: #1D4268;
+                    color: #B55F5E;
                     border: 1px solid #DFC48C;
                     margin-right: 6px;
 
                     &:hover {
-                        background-color: #1D4268;
+                        background-color: #B55F5E;
                         color: white;
                     }
                 }
@@ -479,7 +479,7 @@
                         }
 
                         &.stat-received {
-                            color: #1D4268;
+                            color: #B55F5E;
                         }
 
                         &.stat-rejected {
@@ -489,7 +489,7 @@
                 }
 
                 .receive-action-btn {
-                    background: linear-gradient(135deg, #102A43 0%, #1D4268 100%);
+                    background: linear-gradient(135deg, #9B4948 0%, #B55F5E 100%);
                     color: white;
                     border: none;
                     padding: 10px 24px;
@@ -498,12 +498,12 @@
                     font-weight: 600;
                     cursor: pointer;
                     transition: all 0.2s;
-                    box-shadow: 0 2px 6px rgba(16, 42, 67, 0.3);
+                    box-shadow: 0 2px 6px rgba(155, 73, 72, 0.3);
 
                     &:hover:not(:disabled) {
-                        background: linear-gradient(135deg, #1D4268 0%, #0B1E30 100%);
+                        background: linear-gradient(135deg, #B55F5E 0%, #743332 100%);
                         transform: translateY(-1px);
-                        box-shadow: 0 4px 10px rgba(16, 42, 67, 0.4);
+                        box-shadow: 0 4px 10px rgba(155, 73, 72, 0.4);
                     }
 
                     &:disabled {
@@ -522,7 +522,7 @@
 
                 &.received {
                     background: #F7F5EF;
-                    color: #1D4268;
+                    color: #B55F5E;
                 }
 
                 &.partially-received {
@@ -553,7 +553,7 @@
                 color: #d97706;
 
                 &.status-Received {
-                    color: #1D4268;
+                    color: #B55F5E;
                 }
                 &.status-Dispatched {
                     color: #2563eb;

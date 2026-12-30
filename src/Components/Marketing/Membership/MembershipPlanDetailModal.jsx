@@ -103,7 +103,7 @@ const MembershipPlanDetailModal = ({
                             <div className="detail-hero-info">
                                 <span
                                     className="plan-badge-pill plan-badge-pill--hero"
-                                    style={{ backgroundColor: plan.badgeColor || "#102A43" }}
+                                    style={{ backgroundColor: plan.badgeColor || "#9B4948" }}
                                 >
                                     <MembershipPlanIcon icon={plan.icon} fontSize="inherit" />
                                     {plan.badgeText || "VIP"}

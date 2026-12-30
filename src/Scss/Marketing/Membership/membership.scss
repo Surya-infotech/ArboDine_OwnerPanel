@@ -272,8 +272,8 @@
                 border-radius: 999px;
                 font-size: 12.5px;
                 font-weight: 600;
-                background-color: rgba(16, 42, 67, 0.12);
-                color: #0B1E30;
+                background-color: rgba(155, 73, 72, 0.12);
+                color: #743332;
             }
         }
     }
@@ -360,7 +360,7 @@
                 color: var(--text-color);
 
                 &.highlight {
-                    color: #0B1E30;
+                    color: #743332;
                 }
             }
         }
@@ -479,7 +479,7 @@
                 word-break: break-word;
 
                 &.discount-value-highlight {
-                    color: #0B1E30;
+                    color: #743332;
                     font-size: 14.5px;
                 }
             }
@@ -499,9 +499,9 @@
             border-radius: 999px;
             font-size: 12px;
             font-weight: 600;
-            background: rgba(16, 42, 67, 0.1);
-            color: #0B1E30;
-            border: 1px solid rgba(16, 42, 67, 0.22);
+            background: rgba(155, 73, 72, 0.1);
+            color: #743332;
+            border: 1px solid rgba(155, 73, 72, 0.22);
 
             &.neutral {
                 background: var(--hover-color, #f8fafc);
@@ -564,8 +564,8 @@
         }
 
         &.business {
-            background: rgba(16, 42, 67, 0.12);
-            color: #0B1E30;
+            background: rgba(155, 73, 72, 0.12);
+            color: #743332;
         }
 
         &.branch {

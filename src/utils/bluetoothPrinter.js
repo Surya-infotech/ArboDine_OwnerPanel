@@ -1644,7 +1644,7 @@ const buildOrderReceiptHtml = (order, branchInfo = {}, settings = {}) => {
     html += `<div class="receipt-total-row"><span class="total-lbl">Total Price</span><span class="total-val">${formatReceipt(financials.totalPrice)}</span></div>`;
 
     if (financials.hasReservationDeposit) {
-        html += `<div class="receipt-meta-row" style="color:#0B1E30;font-weight:700;"><span class="meta-lbl">Advance Deposit Applied</span><span class="meta-val">- ${formatReceipt(financials.reservationDepositApplied)}</span></div>`;
+        html += `<div class="receipt-meta-row" style="color:#743332;font-weight:700;"><span class="meta-lbl">Advance Deposit Applied</span><span class="meta-val">- ${formatReceipt(financials.reservationDepositApplied)}</span></div>`;
         html += `<div class="receipt-meta-row" style="font-weight:800;"><span class="meta-lbl">Balance Due</span><span class="meta-val">${formatReceipt(financials.balanceDue)}</span></div>`;
     }
 
@@ -1665,7 +1665,7 @@ const buildOrderReceiptHtml = (order, branchInfo = {}, settings = {}) => {
     }
 
     if (financials.cashbackEarnedAmount > 0) {
-        html += `<div class="receipt-meta-row" style="color:#0B1E30;font-weight:700;"><span class="meta-lbl">Cashback Earned</span><span class="meta-val">+${formatReceipt(financials.cashbackEarnedAmount)} added to wallet</span></div>`;
+        html += `<div class="receipt-meta-row" style="color:#743332;font-weight:700;"><span class="meta-lbl">Cashback Earned</span><span class="meta-val">+${formatReceipt(financials.cashbackEarnedAmount)} added to wallet</span></div>`;
     }
 
     if (s.showLoyaltyPoints !== false && financials.loyalty && (financials.loyalty.pointsRedeemed > 0 || financials.loyalty.pointsEarned > 0 || financials.loyalty.availablePointsAfter != null)) {

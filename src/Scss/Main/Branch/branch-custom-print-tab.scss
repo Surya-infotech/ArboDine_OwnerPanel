@@ -42,7 +42,7 @@
 
         &.active {
           background: #ffffff;
-          color: var(--primary-color, #102A43);
+          color: var(--primary-color, #9B4948);
           box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
         }
 
@@ -389,11 +389,11 @@
 
               &.btn-add-row {
                 background: var(--primary-light, #F7F5EF);
-                border-color: var(--primary-color, #102A43);
-                color: var(--primary-color, #102A43);
+                border-color: var(--primary-color, #9B4948);
+                color: var(--primary-color, #9B4948);
 
                 &:hover {
-                  background: var(--primary-color, #102A43);
+                  background: var(--primary-color, #9B4948);
                   color: #fff;
                 }
               }
@@ -578,7 +578,7 @@
                     }
 
                     input[type="checkbox"] {
-                      accent-color: var(--primary-color, #102A43);
+                      accent-color: var(--primary-color, #9B4948);
                       cursor: pointer;
                       width: 15px;
                       height: 15px;
@@ -657,8 +657,8 @@
         width: 8px;
         height: 8px;
         border-radius: 50%;
-        background: #102A43;
-        box-shadow: 0 0 6px #102A43;
+        background: #9B4948;
+        box-shadow: 0 0 6px #9B4948;
       }
     }
 
@@ -785,7 +785,7 @@
         }
 
         &.receipt-discount-row {
-          color: #0B1E30;
+          color: #743332;
         }
 
         &.receipt-tax-breakdown-row {

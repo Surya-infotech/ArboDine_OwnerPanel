@@ -57,7 +57,7 @@ const ICON_OPTIONS = [
 ];
 
 const COLOR_OPTIONS = [
-    { value: 'feature-icon-green', labelKey: 'colorgreen', color: '#102A43', bg: 'rgba(16, 42, 67, 0.12)' },
+    { value: 'feature-icon-green', labelKey: 'colorgreen', color: '#9B4948', bg: 'rgba(155, 73, 72, 0.12)' },
     { value: 'feature-icon-amber', labelKey: 'coloramber', color: '#d97706', bg: 'rgba(245, 158, 11, 0.14)' },
     { value: 'feature-icon-purple', labelKey: 'purple', color: '#7c3aed', bg: 'rgba(139, 92, 246, 0.14)' },
     { value: 'feature-icon-rose', labelKey: 'colorrose', color: '#e11d48', bg: 'rgba(244, 63, 94, 0.14)' },
@@ -65,7 +65,7 @@ const COLOR_OPTIONS = [
 ];
 
 const PILLAR_COLOR_OPTIONS = [
-    { value: 'green', labelKey: 'colorgreen', color: '#102A43', bg: 'rgba(16, 42, 67, 0.12)' },
+    { value: 'green', labelKey: 'colorgreen', color: '#9B4948', bg: 'rgba(155, 73, 72, 0.12)' },
     { value: 'purple', labelKey: 'purple', color: '#7c3aed', bg: 'rgba(139, 92, 246, 0.14)' },
     { value: 'amber', labelKey: 'coloramber', color: '#d97706', bg: 'rgba(245, 158, 11, 0.14)' },
     { value: 'rose', labelKey: 'colorrose', color: '#e11d48', bg: 'rgba(244, 63, 94, 0.14)' },
@@ -74,12 +74,12 @@ const PILLAR_COLOR_OPTIONS = [
 
 const getPillarColor = (colorClass) => {
     const match = PILLAR_COLOR_OPTIONS.find((c) => c.value === colorClass);
-    return match ? match.color : '#102A43';
+    return match ? match.color : '#9B4948';
 };
 
 const getPillarColorBg = (colorClass) => {
     const match = PILLAR_COLOR_OPTIONS.find((c) => c.value === colorClass);
-    return match ? match.bg : 'rgba(16, 42, 67, 0.12)';
+    return match ? match.bg : 'rgba(155, 73, 72, 0.12)';
 };
 
 const normalizeShowcases = (raw) => {

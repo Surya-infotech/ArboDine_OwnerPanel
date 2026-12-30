@@ -147,11 +147,11 @@
                     }
 
                     &.completed {
-                        border-color: #102A43;
+                        border-color: #9B4948;
                         color: var(--text-color);
 
                         .step-num {
-                            background: #102A43;
+                            background: #9B4948;
                             color: #fff;
                         }
                     }
@@ -432,8 +432,8 @@
 
                 &.ready {
                     background: #F7F5EF;
-                    border-color: #D8E2EC;
-                    color: #0B1E30;
+                    border-color: #EAD5D5;
+                    color: #743332;
                 }
 
                 ul {
@@ -566,8 +566,8 @@
                         }
 
                         &.paid {
-                            background: #EEF3F8;
-                            color: #0B1E30;
+                            background: #F8EEEE;
+                            color: #743332;
                         }
                     }
 
@@ -680,8 +680,8 @@
                             }
 
                             &.paid {
-                                background: #EEF3F8;
-                                color: #0B1E30;
+                                background: #F8EEEE;
+                                color: #743332;
                             }
                         }
 

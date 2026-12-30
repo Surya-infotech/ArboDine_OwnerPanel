@@ -183,7 +183,7 @@ const AllTableReservation = ({ searchValue = "", selectedFiscalYear, selectedBra
                                         {reservation.membership && (reservation.membership.planname || reservation.membership.badgeText || reservation.membership.priorityReservation) ? (
                                             <span
                                                 className="res-vip-badge"
-                                                style={{ backgroundColor: reservation.membership.badgeColor || "#102A43" }}
+                                                style={{ backgroundColor: reservation.membership.badgeColor || "#9B4948" }}
                                             >
                                                 {reservation.membership.badgeText || "VIP"}
                                                 {reservation.membership.priorityReservation ? " · Priority" : ""}

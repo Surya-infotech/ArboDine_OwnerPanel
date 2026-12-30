@@ -108,13 +108,13 @@
                 white-space: nowrap;
 
                 &.excellent {
-                    color: #1D4268;
-                    background-color: rgba(16, 42, 67, 0.12);
+                    color: #B55F5E;
+                    background-color: rgba(155, 73, 72, 0.12);
                 }
 
                 &.verygood {
-                    color: #102A43;
-                    background-color: rgba(16, 42, 67, 0.12);
+                    color: #9B4948;
+                    background-color: rgba(155, 73, 72, 0.12);
                 }
 
                 &.good {
@@ -266,8 +266,8 @@
             }
 
             &.positive-chip {
-                background: rgba(16, 42, 67, 0.08);
-                border: 1px solid rgba(16, 42, 67, 0.22);
+                background: rgba(155, 73, 72, 0.08);
+                border: 1px solid rgba(155, 73, 72, 0.22);
             }
 
             &.top-chip {
@@ -285,8 +285,8 @@
                 flex-shrink: 0;
 
                 &.positive {
-                    background: rgba(16, 42, 67, 0.16);
-                    color: #1D4268;
+                    background: rgba(155, 73, 72, 0.16);
+                    color: #B55F5E;
                 }
 
                 &.top {

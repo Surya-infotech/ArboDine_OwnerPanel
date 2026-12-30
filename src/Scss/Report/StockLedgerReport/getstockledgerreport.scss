@@ -165,7 +165,7 @@
 
     &.badge-success {
         background: #F7F5EF;
-        color: #1D4268;
+        color: #B55F5E;
         border: 1px solid #DFC48C;
     }
 
@@ -176,9 +176,9 @@
     }
 
     &.badge-primary {
-        background: color-mix(in srgb, var(--primary-color, #102A43) 12%, transparent);
-        color: var(--primary-color, #102A43);
-        border: 1px solid color-mix(in srgb, var(--primary-color, #102A43) 30%, transparent);
+        background: color-mix(in srgb, var(--primary-color, #9B4948) 12%, transparent);
+        color: var(--primary-color, #9B4948);
+        border: 1px solid color-mix(in srgb, var(--primary-color, #9B4948) 30%, transparent);
     }
 
     &.badge-warning {

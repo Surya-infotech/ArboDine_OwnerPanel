@@ -24,7 +24,7 @@
             color: var(--text-color, #0f172a);
 
             svg {
-                color: var(--primary-color, #102A43);
+                color: var(--primary-color, #9B4948);
             }
         }
 
@@ -116,13 +116,13 @@
         }
 
         &.collected .rds-icon-wrap {
-            background: rgba(16, 42, 67, 0.12);
-            color: #0B1E30;
+            background: rgba(155, 73, 72, 0.12);
+            color: #743332;
         }
 
         &.applied .rds-icon-wrap {
-            background: rgba(16, 42, 67, 0.12);
-            color: #0B1E30;
+            background: rgba(155, 73, 72, 0.12);
+            color: #743332;
         }
 
         &.refunded .rds-icon-wrap {

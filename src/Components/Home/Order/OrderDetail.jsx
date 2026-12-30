@@ -197,8 +197,8 @@ const OrderDetail = () => {
                         xmlns="http://www.w3.org/2000/svg"
                         className="diet-svg"
                     >
-                        <rect x="1" y="1" width="14" height="14" rx="3" stroke="#102A43" strokeWidth="1.6" fill="#ffffff" />
-                        <circle cx="8" cy="8" r="3.75" fill="#102A43" />
+                        <rect x="1" y="1" width="14" height="14" rx="3" stroke="#9B4948" strokeWidth="1.6" fill="#ffffff" />
+                        <circle cx="8" cy="8" r="3.75" fill="#9B4948" />
                     </svg>
                 ) : (
                     <svg

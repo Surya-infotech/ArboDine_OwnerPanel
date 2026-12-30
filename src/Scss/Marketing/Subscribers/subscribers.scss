@@ -29,7 +29,7 @@
                     gap: 6px;
                     padding: 8px 16px;
                     border-radius: var(--radius-sm, 8px);
-                    background-color: var(--primary-color, #102A43);
+                    background-color: var(--primary-color, #9B4948);
                     color: #ffffff;
                     border: none;
                     font-size: 13.5px;
@@ -39,9 +39,9 @@
                     white-space: nowrap;
 
                     &:hover {
-                        background-color: color-mix(in srgb, var(--primary-color, #102A43) 85%, black);
+                        background-color: color-mix(in srgb, var(--primary-color, #9B4948) 85%, black);
                         transform: translateY(-1px);
-                        box-shadow: 0 4px 10px rgba(16, 42, 67, 0.25);
+                        box-shadow: 0 4px 10px rgba(155, 73, 72, 0.25);
                     }
 
                     &:active {
@@ -128,7 +128,7 @@
         gap: 6px;
         padding: 8px 16px;
         border-radius: 8px;
-        background-color: var(--primary-color, #102A43);
+        background-color: var(--primary-color, #9B4948);
         color: #ffffff;
         border: none;
         font-size: 13px;
@@ -138,9 +138,9 @@
         white-space: nowrap;
 
         &:hover {
-            background-color: color-mix(in srgb, var(--primary-color, #102A43) 85%, black);
+            background-color: color-mix(in srgb, var(--primary-color, #9B4948) 85%, black);
             transform: translateY(-1px);
-            box-shadow: 0 4px 10px rgba(16, 42, 67, 0.25);
+            box-shadow: 0 4px 10px rgba(155, 73, 72, 0.25);
         }
 
         &:active {
@@ -203,7 +203,7 @@
             width: 20px;
             height: 20px;
             cursor: pointer;
-            accent-color: var(--primary-color, #102A43);
+            accent-color: var(--primary-color, #9B4948);
             border-radius: 4px;
             vertical-align: middle;
             display: inline-block;
@@ -246,7 +246,7 @@
                 transition: background-color 0.15s ease;
 
                 &.subscriber-row--selected {
-                    background-color: color-mix(in srgb, var(--primary-color, #102A43) 12%, transparent) !important;
+                    background-color: color-mix(in srgb, var(--primary-color, #9B4948) 12%, transparent) !important;
                 }
             }
 
@@ -283,9 +283,9 @@
                 text-transform: capitalize;
 
                 &.subscribed {
-                    background: rgba(16, 42, 67, 0.12);
-                    color: #102A43;
-                    border: 1px solid rgba(16, 42, 67, 0.25);
+                    background: rgba(155, 73, 72, 0.12);
+                    color: #9B4948;
+                    border: 1px solid rgba(155, 73, 72, 0.25);
                 }
 
                 &.unsubscribed {
@@ -310,12 +310,12 @@
 
                 .action-icon,
                 .reply-icon {
-                    color: var(--primary-color, #102A43);
+                    color: var(--primary-color, #9B4948);
                     padding: 4px;
                     transition: all 0.2s ease;
 
                     &:hover {
-                        color: #0B1E30;
+                        color: #743332;
                         background-color: rgba(0, 0, 0, 0.05);
                         transform: scale(1.1);
                     }
@@ -389,7 +389,7 @@
             gap: 12px;
 
             .subscriber-email-header-icon {
-                color: var(--primary-color, #102A43);
+                color: var(--primary-color, #9B4948);
                 font-size: 26px;
             }
 
@@ -441,7 +441,7 @@
             font-size: 13.5px;
 
             svg {
-                color: var(--primary-color, #102A43);
+                color: var(--primary-color, #9B4948);
             }
         }
 
@@ -459,8 +459,8 @@
             }
 
             &.selected {
-                background: #EEF3F8;
-                color: #0B1E30;
+                background: #F8EEEE;
+                color: #743332;
             }
 
             &.single {
@@ -556,9 +556,9 @@
                 }
 
                 &.active {
-                    color: var(--primary-color, #102A43);
-                    background: color-mix(in srgb, var(--primary-color, #102A43) 10%, transparent);
-                    border-color: color-mix(in srgb, var(--primary-color, #102A43) 30%, transparent);
+                    color: var(--primary-color, #9B4948);
+                    background: color-mix(in srgb, var(--primary-color, #9B4948) 10%, transparent);
+                    border-color: color-mix(in srgb, var(--primary-color, #9B4948) 30%, transparent);
                 }
 
                 svg {
@@ -692,16 +692,16 @@
         gap: 10px;
 
         .subscriber-email-send-btn {
-            background-color: var(--primary-color, #102A43);
-            border-color: var(--primary-color, #102A43);
+            background-color: var(--primary-color, #9B4948);
+            border-color: var(--primary-color, #9B4948);
             font-weight: 600;
             padding: 8px 20px;
             display: inline-flex;
             align-items: center;
 
             &:hover {
-                background-color: #0B1E30;
-                border-color: #0B1E30;
+                background-color: #743332;
+                border-color: #743332;
             }
         }
     }

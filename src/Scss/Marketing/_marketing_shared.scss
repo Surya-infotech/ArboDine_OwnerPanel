@@ -246,8 +246,8 @@
         &.deposit_refund,
         &.release,
         &.unfreeze {
-            background: #EEF3F8;
-            color: #0B1E30;
+            background: #F8EEEE;
+            color: #743332;
         }
 
         &.frozen,
@@ -775,7 +775,7 @@
                 display: flex;
                 align-items: center;
                 gap: 8px;
-                color: #0B1E30;
+                color: #743332;
                 font-weight: 700;
             }
 
@@ -825,8 +825,8 @@
             }
 
             .submit-btn {
-                background-color: var(--primary-color, #102A43);
-                border-color: var(--primary-color, #102A43);
+                background-color: var(--primary-color, #9B4948);
+                border-color: var(--primary-color, #9B4948);
                 color: #ffffff;
             }
         }

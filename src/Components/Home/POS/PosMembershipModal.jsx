@@ -92,7 +92,7 @@ const PosMembershipModal = ({
           <div
             className="pos-member-applied-card"
             style={{
-              borderColor: appliedMembership.membership.badgeColor || "#102A43",
+              borderColor: appliedMembership.membership.badgeColor || "#9B4948",
             }}
           >
             <div className="pos-member-applied-head">
@@ -101,7 +101,7 @@ const PosMembershipModal = ({
                   <span
                     className="pos-member-vip-pill"
                     style={{
-                      backgroundColor: appliedMembership.membership.badgeColor || "#102A43",
+                      backgroundColor: appliedMembership.membership.badgeColor || "#9B4948",
                     }}
                   >
                     <CardMembershipIcon className="pos-icon-13" />

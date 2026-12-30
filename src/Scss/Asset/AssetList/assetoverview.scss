@@ -239,8 +239,8 @@
         text-transform: capitalize;
 
         &.new {
-            background-color: #D8E2EC;
-            color: #0B1E30;
+            background-color: #EAD5D5;
+            color: #743332;
         }
         &.good {
             background-color: #e0f2fe;
@@ -270,7 +270,7 @@
 
         &.in_use {
             background-color: #F7F5EF;
-            color: #0B1E30;
+            color: #743332;
             border-color: #DFC48C;
         }
         &.in_storage {
@@ -296,8 +296,8 @@
         }
         &.received {
             background-color: #F7F5EF;
-            color: #0B1E30;
-            border-color: #D8E2EC;
+            color: #743332;
+            border-color: #EAD5D5;
         }
         &.cancelled {
             background-color: #fef2f2;
@@ -306,7 +306,7 @@
         }
         &.active {
             background-color: #F7F5EF;
-            color: #0B1E30;
+            color: #743332;
             border-color: #DFC48C;
         }
         &.inactive {
@@ -321,7 +321,7 @@
         }
         &.completed {
             background-color: #F7F5EF;
-            color: #0B1E30;
+            color: #743332;
             border-color: #DFC48C;
         }
         &.damaged {

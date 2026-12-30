@@ -338,8 +338,8 @@
                 }
 
                 &.stat-valid {
-                    background: color-mix(in srgb, #102A43 15%, transparent);
-                    color: #102A43;
+                    background: color-mix(in srgb, #9B4948 15%, transparent);
+                    color: #9B4948;
                 }
 
                 &.stat-skipped {
@@ -404,8 +404,8 @@
                         }
 
                         &.veg {
-                            background: rgba(16, 42, 67, 0.15);
-                            color: #102A43;
+                            background: rgba(155, 73, 72, 0.15);
+                            color: #9B4948;
                         }
 
                         &.nonveg {
@@ -436,10 +436,10 @@
         .import-all-valid-box {
             margin-top: 12px;
             padding: 10px 14px;
-            background: rgba(16, 42, 67, 0.08);
-            border: 1px solid rgba(16, 42, 67, 0.25);
+            background: rgba(155, 73, 72, 0.08);
+            border: 1px solid rgba(155, 73, 72, 0.25);
             border-radius: 8px;
-            color: #102A43;
+            color: #9B4948;
             font-size: 0.82rem;
             display: flex;
             align-items: center;
@@ -448,7 +448,7 @@
 
             .valid-status-icon {
                 font-size: 1.1rem !important;
-                color: #102A43;
+                color: #9B4948;
             }
         }
 
@@ -469,9 +469,9 @@
             }
 
             &.success {
-                background: rgba(16, 42, 67, 0.12);
-                color: #102A43;
-                border: 1px solid rgba(16, 42, 67, 0.3);
+                background: rgba(155, 73, 72, 0.12);
+                color: #9B4948;
+                border: 1px solid rgba(155, 73, 72, 0.3);
             }
 
             &.error {

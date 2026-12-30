@@ -34,7 +34,7 @@
     .brand-logo-text {
       font-size: 1.2rem;
       font-weight: 700;
-      color: var(--primary-color, #102A43);
+      color: var(--primary-color, #9B4948);
       letter-spacing: -0.02em;
     }
 
@@ -161,15 +161,15 @@
       font-weight: 600;
       border: none;
       cursor: pointer;
-      background: var(--primary-color, #102A43);
+      background: var(--primary-color, #9B4948);
       color: #ffffff;
-      box-shadow: 0 4px 12px rgba(16, 42, 67, 0.25);
+      box-shadow: 0 4px 12px rgba(155, 73, 72, 0.25);
       transition: all 0.2s ease;
 
       &:hover {
-        background: #1D4268;
+        background: #B55F5E;
         transform: translateY(-1px);
-        box-shadow: 0 6px 16px rgba(16, 42, 67, 0.35);
+        box-shadow: 0 6px 16px rgba(155, 73, 72, 0.35);
       }
 
       &:active {

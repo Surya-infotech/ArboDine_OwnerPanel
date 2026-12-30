@@ -4,13 +4,13 @@
 
 .discount-cell-sum {
   display: inline-block;
-  color: #1D4268;
+  color: #B55F5E;
   font-weight: 600;
   white-space: nowrap;
 
   &.has-breakdown {
     cursor: pointer;
-    border-bottom: 1px dashed rgba(16, 42, 67, 0.45);
+    border-bottom: 1px dashed rgba(155, 73, 72, 0.45);
   }
 }
 

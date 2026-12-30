@@ -62,15 +62,15 @@
         font-size: 0.88rem;
         font-weight: 600;
         cursor: pointer;
-        background: var(--primary-color, #102A43);
+        background: var(--primary-color, #9B4948);
         color: #fff;
         border: none;
-        box-shadow: 0 2px 6px color-mix(in srgb, var(--primary-color, #102A43) 30%, transparent);
+        box-shadow: 0 2px 6px color-mix(in srgb, var(--primary-color, #9B4948) 30%, transparent);
         transition: all 0.2s ease;
 
         &:hover {
-            background: color-mix(in srgb, var(--primary-color, #102A43) 88%, #000);
-            box-shadow: 0 4px 12px color-mix(in srgb, var(--primary-color, #102A43) 40%, transparent);
+            background: color-mix(in srgb, var(--primary-color, #9B4948) 88%, #000);
+            box-shadow: 0 4px 12px color-mix(in srgb, var(--primary-color, #9B4948) 40%, transparent);
             transform: translateY(-1px);
         }
 
@@ -172,9 +172,9 @@
                     font-weight: 600;
                     padding: 2px 8px;
                     border-radius: 12px;
-                    background: color-mix(in srgb, var(--primary-color, #102A43) 12%, transparent);
-                    color: var(--primary-color, #102A43);
-                    border: 1px solid color-mix(in srgb, var(--primary-color, #102A43) 25%, transparent);
+                    background: color-mix(in srgb, var(--primary-color, #9B4948) 12%, transparent);
+                    color: var(--primary-color, #9B4948);
+                    border: 1px solid color-mix(in srgb, var(--primary-color, #9B4948) 25%, transparent);
                 }
             }
 
@@ -195,7 +195,7 @@
                     gap: 5px;
 
                     &.open {
-                        color: #1D4268;
+                        color: #B55F5E;
                     }
 
                     &.closed {
@@ -230,7 +230,7 @@
             .btn-station-link {
                 background: none;
                 border: none;
-                color: var(--primary-color, #102A43);
+                color: var(--primary-color, #9B4948);
                 font-weight: 600;
                 cursor: pointer;
                 font-size: 0.95rem;
@@ -243,7 +243,7 @@
                 transition: background-color 0.15s ease, color 0.15s ease;
 
                 &:hover {
-                    background-color: color-mix(in srgb, var(--primary-color, #102A43) 12%, transparent);
+                    background-color: color-mix(in srgb, var(--primary-color, #9B4948) 12%, transparent);
                     text-decoration: none;
                 }
             }
@@ -254,7 +254,7 @@
         text-align: center;
         padding: 56px 28px;
         background: color-mix(in srgb, var(--secondary-color, #C6A15B) 6%, var(--background-color, #f8fafc));
-        border: 1.5px dashed color-mix(in srgb, var(--primary-color, #102A43) 28%, var(--border-color, #e2e8f0));
+        border: 1.5px dashed color-mix(in srgb, var(--primary-color, #9B4948) 28%, var(--border-color, #e2e8f0));
         border-radius: var(--radius-lg, 12px);
         display: flex;
         flex-direction: column;
@@ -267,8 +267,8 @@
             width: 64px;
             height: 64px;
             border-radius: 50%;
-            background: color-mix(in srgb, var(--primary-color, #102A43) 12%, transparent);
-            border: 1px solid color-mix(in srgb, var(--primary-color, #102A43) 22%, transparent);
+            background: color-mix(in srgb, var(--primary-color, #9B4948) 12%, transparent);
+            border: 1px solid color-mix(in srgb, var(--primary-color, #9B4948) 22%, transparent);
             display: flex;
             align-items: center;
             justify-content: center;
@@ -276,7 +276,7 @@
 
             .empty-icon {
                 font-size: 32px;
-                color: var(--primary-color, #102A43);
+                color: var(--primary-color, #9B4948);
             }
         }
 

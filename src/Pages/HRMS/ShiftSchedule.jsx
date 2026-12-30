@@ -37,7 +37,7 @@ import "../../Scss/Pages/Custom/deletemodal.scss";
 import "../../Scss/Report/ReportDateFilter.scss";
 import "../../Scss/HRMS/Shifts/shiftschedule.scss";
 
-const SHIFT_COLORS = ["#0284c7", "#102A43", "#9333ea", "#d97706", "#dc2626", "#0B1E30"];
+const SHIFT_COLORS = ["#0284c7", "#9B4948", "#9333ea", "#d97706", "#dc2626", "#743332"];
 
 const toMondayDateStr = (dateObj = new Date()) => {
   const d = new Date(dateObj);

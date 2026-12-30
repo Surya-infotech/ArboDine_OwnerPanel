@@ -67,8 +67,8 @@
                     text-overflow: ellipsis;
                     line-height: 1.2;
                     background-color: #F7F5EF;
-                    color: #0B1E30;
-                    border: 1px solid #D8E2EC;
+                    color: #743332;
+                    border: 1px solid #EAD5D5;
                     padding: 2px 7px;
                     border-radius: 4px;
                     font-size: 0.72rem;
@@ -123,11 +123,11 @@
                 }
 
                 &.dine-in {
-                    background-color: #102A43;
+                    background-color: #9B4948;
                 }
 
                 &.quick-order {
-                    background-color: #0B1E30;
+                    background-color: #743332;
                     white-space: normal;
                     line-height: 1.25;
                 }
@@ -283,7 +283,7 @@
                                 }
 
                                 &.checked {
-                                    color: #102A43;
+                                    color: #9B4948;
                                 }
 
                                 &.cancelled {
@@ -675,11 +675,11 @@ body.rtl-mode {
                     }
 
                     &.dine-in {
-                        background-color: #102A43;
+                        background-color: #9B4948;
                     }
 
                     &.quick-order {
-                        background-color: #0B1E30;
+                        background-color: #743332;
                     }
                 }
 

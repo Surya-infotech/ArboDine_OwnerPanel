@@ -39,7 +39,7 @@ import { formatCurrencyFromDetails } from "../../../utils/FormatCurrency";
 import { downloadCustomer360Pdf, formatCustomer360TimelineAmount, formatCustomer360TimelineStatus } from "../../../utils/customer360PdfGenerator";
 import "../../../Scss/Main/Customer/customer360profile.scss";
 
-const CHANNEL_COLORS = ["#1D4268", "#2563eb", "#d97706", "#7c3aed", "#db2777", "#475569"];
+const CHANNEL_COLORS = ["#B55F5E", "#2563eb", "#d97706", "#7c3aed", "#db2777", "#475569"];
 const PRESET_TAGS = ["VIP", "Regular", "Corporate", "Family", "High Spender"];
 const PRESET_DIETARY = ["Nut Allergy", "Gluten Free", "Dairy Free", "Vegetarian", "Vegan", "Shellfish Allergy"];
 
@@ -450,7 +450,7 @@ const Customer360Profile = () => {
                         <div
                             className="membership-chip"
                             style={{
-                                backgroundColor: loyalty.activeMembership.badgeColor || "#102A43",
+                                backgroundColor: loyalty.activeMembership.badgeColor || "#9B4948",
                             }}
                         >
                             <CardMembershipOutlinedIcon fontSize="small" />

@@ -177,7 +177,7 @@
             background: none;
             border: none;
             padding: 0;
-            color: var(--primary-color, #102A43);
+            color: var(--primary-color, #9B4948);
             font-weight: 600;
             cursor: pointer;
             text-decoration: none;
@@ -188,8 +188,8 @@
             align-items: center;
             padding: 3px 10px;
             border-radius: 6px;
-            background-color: color-mix(in srgb, var(--primary-color, #102A43) 12%, transparent);
-            color: var(--primary-color, #102A43);
+            background-color: color-mix(in srgb, var(--primary-color, #9B4948) 12%, transparent);
+            color: var(--primary-color, #9B4948);
             font-weight: 700;
             font-size: 12px;
             letter-spacing: 0.4px;
@@ -201,7 +201,7 @@
         }
 
         .positive-roi-cell {
-            color: #1D4268;
+            color: #B55F5E;
             font-weight: 700;
         }
 
@@ -236,8 +236,8 @@
             text-transform: capitalize;
 
             &.status-paid {
-                background-color: rgba(16, 42, 67, 0.14);
-                color: #1D4268;
+                background-color: rgba(155, 73, 72, 0.14);
+                color: #B55F5E;
             }
 
             &.status-refunded {

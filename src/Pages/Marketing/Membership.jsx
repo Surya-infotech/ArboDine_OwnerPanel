@@ -543,7 +543,7 @@ const Membership = () => {
                                                             <div className="d-inline-flex align-items-center gap-2">
                                                                 <span
                                                                     className="plan-badge-pill"
-                                                                    style={{ backgroundColor: plan.badgeColor || "#102A43" }}
+                                                                    style={{ backgroundColor: plan.badgeColor || "#9B4948" }}
                                                                 >
                                                                     <MembershipPlanIcon icon={plan.icon} fontSize="inherit" />
                                                                     {plan.badgeText || "VIP"}

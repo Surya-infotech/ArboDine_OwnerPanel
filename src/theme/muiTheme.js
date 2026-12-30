@@ -24,7 +24,7 @@ export const muiTheme = createTheme({
     // CSS variables like `var(--primary-color)` will crash `createTheme()`.
     // We keep palette values as safe fallbacks, and drive real colors via CSS vars
     // in component overrides (Button/Card/Input/Table/etc).
-    primary: { main: "#102A43" },
+    primary: { main: "#9B4948" },
     secondary: { main: "#C6A15B" },
     background: {
       default: "#f8fafc",

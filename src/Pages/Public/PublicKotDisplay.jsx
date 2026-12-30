@@ -134,8 +134,8 @@ const PublicKotDisplay = () => {
                         xmlns="http://www.w3.org/2000/svg"
                         className="diet-svg"
                     >
-                        <rect x="1" y="1" width="14" height="14" rx="3" stroke="#102A43" strokeWidth="1.6" fill="#ffffff" />
-                        <circle cx="8" cy="8" r="3.75" fill="#102A43" />
+                        <rect x="1" y="1" width="14" height="14" rx="3" stroke="#9B4948" strokeWidth="1.6" fill="#ffffff" />
+                        <circle cx="8" cy="8" r="3.75" fill="#9B4948" />
                     </svg>
                 ) : (
                     <svg
@@ -1372,11 +1372,11 @@ const PublicKotDisplay = () => {
                                 <div
                                     className="kds-station-chip kds-station-chip--active kds-station-chip--readonly"
                                     style={{
-                                        borderColor: currentStation.color || "#102A43",
+                                        borderColor: currentStation.color || "#9B4948",
                                         backgroundColor: currentStation.color ? `${currentStation.color}18` : "#F7F5EF",
                                     }}
                                 >
-                                    <span className="station-dot" style={{ backgroundColor: currentStation.color || "#102A43" }} />
+                                    <span className="station-dot" style={{ backgroundColor: currentStation.color || "#9B4948" }} />
                                     <span className="station-chip-title">{currentStation.stationname}</span>
                                     {currentStation.stationcode && <span className="station-chip-code">[{currentStation.stationcode}]</span>}
                                     <span className="station-chip-count">({count})</span>

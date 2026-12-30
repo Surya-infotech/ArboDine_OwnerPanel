@@ -65,12 +65,12 @@
       }
       &.completed {
         background-color: #F7F5EF;
-        color: #0B1E30;
+        color: #743332;
         border-color: #DFC48C;
       }
       &.in_use {
         background-color: #F7F5EF;
-        color: #0B1E30;
+        color: #743332;
         border-color: #DFC48C;
       }
       &.in_storage {
@@ -169,7 +169,7 @@
         word-break: break-word;
 
         &.cost-value {
-          color: #0B1E30;
+          color: #743332;
           font-size: 15px;
         }
 
@@ -226,7 +226,7 @@
     &.completed,
     &.in_use {
       background-color: #F7F5EF;
-      color: #0B1E30;
+      color: #743332;
       border-color: #DFC48C;
     }
     &.in_storage {

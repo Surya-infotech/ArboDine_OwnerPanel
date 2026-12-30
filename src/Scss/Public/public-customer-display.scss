@@ -51,7 +51,7 @@
             .cfd-logo-placeholder {
                 width: 44px;
                 height: 44px;
-                background: linear-gradient(135deg, #102A43, #1D4268);
+                background: linear-gradient(135deg, #9B4948, #B55F5E);
                 border-radius: 8px;
                 display: flex;
                 align-items: center;
@@ -143,12 +143,12 @@
                 font-weight: 600;
 
                 &.online {
-                    background: rgba(16, 42, 67, 0.15);
+                    background: rgba(155, 73, 72, 0.15);
                     color: #C6A15B;
-                    border: 1px solid rgba(16, 42, 67, 0.3);
+                    border: 1px solid rgba(155, 73, 72, 0.3);
 
                     .status-dot {
-                        color: #102A43;
+                        color: #9B4948;
                         animation: pulse-dot 2s infinite;
                     }
                 }
@@ -284,10 +284,10 @@
                                 }
 
                                 &.selected {
-                                    background: rgba(16, 42, 67, 0.2) !important;
+                                    background: rgba(155, 73, 72, 0.2) !important;
                                     color: #C6A15B !important;
                                     font-weight: 700 !important;
-                                    border: 1px solid rgba(16, 42, 67, 0.35) !important;
+                                    border: 1px solid rgba(155, 73, 72, 0.35) !important;
                                 }
 
                                 .flag-icon {
@@ -459,8 +459,8 @@
                                     flex-shrink: 0;
 
                                     &.veg {
-                                        background-color: #102A43;
-                                        box-shadow: 0 0 6px rgba(16, 42, 67, 0.6);
+                                        background-color: #9B4948;
+                                        box-shadow: 0 0 6px rgba(155, 73, 72, 0.6);
                                     }
 
                                     &.nonveg {
@@ -587,14 +587,14 @@
                     width: 90px;
                     height: 90px;
                     border-radius: 50%;
-                    background: rgba(16, 42, 67, 0.12);
+                    background: rgba(155, 73, 72, 0.12);
                     display: flex;
                     align-items: center;
                     justify-content: center;
 
                     .bag-icon {
                         font-size: 48px;
-                        color: #102A43;
+                        color: #9B4948;
                     }
                 }
 
@@ -649,7 +649,7 @@
                     width: 100px;
                     height: 100px;
                     border-radius: 50%;
-                    background: rgba(16, 42, 67, 0.2);
+                    background: rgba(155, 73, 72, 0.2);
                     display: flex;
                     align-items: center;
                     justify-content: center;
@@ -698,7 +698,7 @@
                     align-items: center;
                     padding: 6px 16px;
                     border-radius: 9999px;
-                    background: rgba(16, 42, 67, 0.22);
+                    background: rgba(155, 73, 72, 0.22);
                     border: 1px solid rgba(198, 161, 91, 0.45);
                     color: #DFC48C;
                     font-size: 0.95rem;
@@ -736,14 +736,14 @@
                 width: 96px;
                 height: 96px;
                 border-radius: 50%;
-                background: rgba(16, 42, 67, 0.12);
+                background: rgba(155, 73, 72, 0.12);
                 display: flex;
                 align-items: center;
                 justify-content: center;
 
                 .bag-icon {
                     font-size: 52px;
-                    color: #102A43;
+                    color: #9B4948;
                 }
             }
 
@@ -921,7 +921,7 @@
                         .cfd-total-amount {
                             font-size: 2.2rem;
                             font-weight: 900;
-                            color: #102A43;
+                            color: #9B4948;
                             letter-spacing: -0.02em;
                             font-variant-numeric: tabular-nums;
                             text-align: right;

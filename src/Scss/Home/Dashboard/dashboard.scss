@@ -75,7 +75,7 @@
                 margin-top: 2px;
 
                 &.positive {
-                    color: #102A43;
+                    color: #9B4948;
                 }
 
                 &.negative {
@@ -432,7 +432,7 @@
                                 display: inline-block;
                                 padding: 2px 7px;
                                 border-radius: 4px;
-                                background-color: var(--primary-color, #102A43);
+                                background-color: var(--primary-color, #9B4948);
                                 color: #ffffff;
                                 font-size: 0.72rem;
                                 font-weight: 600;
@@ -463,11 +463,11 @@
                                 }
 
                                 &.dine-in {
-                                    background-color: #102A43;
+                                    background-color: #9B4948;
                                 }
 
                                 &.quick-order {
-                                    background-color: #0B1E30;
+                                    background-color: #743332;
                                 }
                             }
                         }
@@ -922,7 +922,7 @@
     }
 
     .tooltip-revenue {
-        color: var(--primary-color, #102A43);
+        color: var(--primary-color, #9B4948);
         margin: 2px 0;
         font-weight: 600;
     }
@@ -933,7 +933,7 @@
     }
 
     .tooltip-income {
-        color: #102A43;
+        color: #9B4948;
         margin: 3px 0;
         font-weight: 600;
     }
@@ -955,7 +955,7 @@
         font-weight: 700;
 
         &.positive {
-            color: #102A43;
+            color: #9B4948;
         }
 
         &.negative {
@@ -1292,7 +1292,7 @@
                     border-radius: 50%;
 
                     &.income-dot {
-                        background: #102A43;
+                        background: #9B4948;
                     }
 
                     &.expense-dot {
@@ -1311,11 +1311,11 @@
                 }
 
                 &.income {
-                    border-color: rgba(16, 42, 67, 0.25);
-                    background: rgba(16, 42, 67, 0.06);
+                    border-color: rgba(155, 73, 72, 0.25);
+                    background: rgba(155, 73, 72, 0.06);
 
                     .pill-value {
-                        color: #1D4268;
+                        color: #B55F5E;
                     }
                 }
 
@@ -1330,11 +1330,11 @@
 
                 &.balance {
                     &.positive {
-                        border-color: rgba(16, 42, 67, 0.3);
-                        background: rgba(16, 42, 67, 0.1);
+                        border-color: rgba(155, 73, 72, 0.3);
+                        background: rgba(155, 73, 72, 0.1);
 
                         .pill-value {
-                            color: #1D4268;
+                            color: #B55F5E;
                         }
                     }
 

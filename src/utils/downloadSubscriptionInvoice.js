@@ -32,13 +32,13 @@ function getGeneratedDateTime() {
 
 function getThemePrimaryRgbForPdf() {
     const raw = getComputedStyle(document.documentElement).getPropertyValue('--primary-color').trim();
-    if (!raw) return 'rgb(16, 42, 67)';
+    if (!raw) return 'rgb(155, 73, 72)';
     if (/^rgb/i.test(raw)) return raw;
     let hex = raw.replace('#', '');
     if (hex.length === 3) hex = hex.split('').map((c) => c + c).join('');
-    if (hex.length !== 6) return 'rgb(16, 42, 67)';
+    if (hex.length !== 6) return 'rgb(155, 73, 72)';
     const n = parseInt(hex, 16);
-    if (Number.isNaN(n)) return 'rgb(16, 42, 67)';
+    if (Number.isNaN(n)) return 'rgb(155, 73, 72)';
     return `rgb(${(n >> 16) & 255},${(n >> 8) & 255},${n & 255})`;
 }
 
@@ -53,7 +53,7 @@ function hexToRgb(hex) {
 }
 
 function resolveThemeColors(themeHex) {
-    const hex = themeHex && /^#?[0-9a-f]{3,6}$/i.test(String(themeHex).trim()) ? String(themeHex).trim() : '#102A43';
+    const hex = themeHex && /^#?[0-9a-f]{3,6}$/i.test(String(themeHex).trim()) ? String(themeHex).trim() : '#9B4948';
     const normalizedHex = hex.startsWith('#') ? hex : `#${hex}`;
     return {
         hex: normalizedHex,
@@ -226,7 +226,7 @@ const DEFAULT_INVOICE_COMPANY = {
 };
 
 async function fetchInvoiceBranding(adminPanelBackendPath) {
-    const empty = { logoUrl: '/logo.png', softwareName: 'ArboDine', primaryColor: '#102A43', company: DEFAULT_INVOICE_COMPANY };
+    const empty = { logoUrl: '/logo.png', softwareName: 'ArboDine', primaryColor: '#9B4948', company: DEFAULT_INVOICE_COMPANY };
     if (!adminPanelBackendPath) return empty;
 
     try {
@@ -248,7 +248,7 @@ async function fetchInvoiceBranding(adminPanelBackendPath) {
         return {
             logoUrl: '/logo.png',
             softwareName: 'ArboDine',
-            primaryColor: '#102A43',
+            primaryColor: '#9B4948',
             company: {
                 email: general.email || DEFAULT_INVOICE_COMPANY.email,
                 phone: general.phone || DEFAULT_INVOICE_COMPANY.phone,
@@ -455,7 +455,7 @@ function generateSubscriptionInvoiceStyles(theme) {
             text-transform: capitalize;
         }
         .invoice-wrapper .status-paid {
-            background-color: #102A43;
+            background-color: #9B4948;
         }
         .invoice-wrapper .status-unpaid {
             background-color: #dc3545;
@@ -481,7 +481,7 @@ function generateSubscriptionInvoiceStyles(theme) {
             padding: 5px 8px;
         }
         .invoice-wrapper .module-check {
-            color: #102A43;
+            color: #9B4948;
             font-weight: 700;
             flex-shrink: 0;
         }

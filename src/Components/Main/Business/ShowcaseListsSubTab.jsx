@@ -200,7 +200,7 @@ const ShowcaseListsSubTab = ({
 
     const tagColorOptions = useMemo(
         () => [
-            { value: 'pill-emerald', label: translations.emeraldgreen, color: '#102A43', bg: 'rgba(16, 42, 67, 0.12)' },
+            { value: 'pill-emerald', label: translations.emeraldgreen, color: '#9B4948', bg: 'rgba(155, 73, 72, 0.12)' },
             { value: 'pill-amber', label: translations.goldamber, color: '#d97706', bg: 'rgba(245, 158, 11, 0.14)' },
             { value: 'pill-rose', label: translations.rosered, color: '#e11d48', bg: 'rgba(244, 63, 94, 0.14)' },
             { value: 'pill-blue', label: translations.skyblue, color: '#0284c7', bg: 'rgba(2, 132, 199, 0.14)' },
