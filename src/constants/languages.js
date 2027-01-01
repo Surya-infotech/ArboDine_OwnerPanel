@@ -1,4 +1,5 @@
 const LANGUAGE_OPTIONS = [
+    { name: 'Afrikaans', code: 'ZA', short: 'Afr' },
     { name: 'Arabic', code: 'SA', short: 'Ara' },
     { name: 'Chinese (S)', code: 'CN', short: 'ZH-S' },
     { name: 'Chinese (T)', code: 'TW', short: 'ZH-T' },
@@ -17,11 +18,13 @@ const LANGUAGE_OPTIONS = [
     { name: 'Russian', code: 'RU', short: 'Rus' },
     { name: 'Spanish', code: 'ES', short: 'Spa' },
     { name: 'Turkish', code: 'TR', short: 'Tur' },
+    { name: 'Zulu', code: 'ZA', short: 'Zul' },
 ];
 
 const DEFAULT_LANGUAGE = 'English';
 
 const BROWSER_LANG_MAP = {
+    af: 'Afrikaans',
     ar: 'Arabic',
     nl: 'Dutch',
     en: 'English',
@@ -37,6 +40,7 @@ const BROWSER_LANG_MAP = {
     ru: 'Russian',
     es: 'Spanish',
     tr: 'Turkish',
+    zu: 'Zulu',
 };
 
 const isSupportedLanguage = (lang) =>
